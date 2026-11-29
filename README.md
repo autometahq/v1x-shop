@@ -50,7 +50,7 @@ Business rules used in the data, FAQ and policies: delivery BDT 70 inside Dhaka 
 
 ## Deploy on Vercel
 
-Import the repo. `vercel.json` already sets the build command (`node scripts/build.mjs`) and output directory (`public`). The sitemap uses `SITE_URL`, or `VERCEL_PROJECT_PRODUCTION_URL` automatically, or falls back to `https://petzone.vercel.app`.
+Import the repo. `vercel.json` already sets the build command (`node scripts/build.mjs`) and output directory (`public`). The sitemap uses `SITE_URL`, or `VERCEL_PROJECT_PRODUCTION_URL` automatically, or falls back to `https://petzonex.vercel.app`.
 
 ## Notes
 

@@ -11,7 +11,7 @@ export const DATA = join(ROOT, 'data');
 export const SITE_URL = (
   process.env.SITE_URL ||
   (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : '') ||
-  'https://petzone.vercel.app'
+  'https://petzonex.vercel.app'
 ).replace(/\/+$/, '');
 
 export const SITE = {

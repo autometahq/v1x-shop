@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#FFD43B"/><circle cx="980" cy="150" r="220" fill="#2BB673" stroke="#1A1A1A" stroke-width="6"/><g transform="translate(760 130) scale(6)"><path class="tail" d="M52 44c9-1 11-9 8-15" fill="none" stroke="#0E5E3A" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M32 3C17 3 6 14 6 28.5 6 43 19 51 32 62c13-11 26-19 26-33.5C58 14 47 3 32 3z" fill="#FFD43B" stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round"/>
+<polygon class="ear-l" points="17,26 19,10 31,19" fill="#2BB673" stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round"/>
+<polygon class="ear-r" points="47,26 45,10 33,19" fill="#2BB673" stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="32" cy="31" rx="15.5" ry="13" fill="#2BB673" stroke="#1A1A1A" stroke-width="3"/>
+<ellipse class="eye" cx="26" cy="30" rx="2.3" ry="3.2" fill="#1A1A1A"/>
+<ellipse class="eye" cx="38" cy="30" rx="2.3" ry="3.2" fill="#1A1A1A"/>
+<path d="M30 35.5h4l-2 2.5z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M32 38c-1.5 2.5-4.5 2.5-6 .5M32 38c1.5 2.5 4.5 2.5 6 .5" fill="none" stroke="#1A1A1A" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M21 35l-6-1.5M21 38l-6 1.5M43 35l6-1.5M43 38l6 1.5" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/></g><text x="70" y="290" font-family="Arial Black,Helvetica,sans-serif" font-weight="900" font-size="130" fill="#1A1A1A">Pet<tspan fill="#0E5E3A">Zone</tspan></text><text x="74" y="380" font-family="Helvetica,Arial,sans-serif" font-size="44" font-weight="700" fill="#1A1A1A">Everything your cat actually wants.</text><text x="74" y="450" font-family="Helvetica,Arial,sans-serif" font-size="32" fill="#1A1A1A">Food · Beds · Collars · Litter · Medicine</text></svg>

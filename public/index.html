@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PetZone | Everything your cat actually wants</title>
+<meta name="description" content="PetZone is a minimalist cat shop for Bangladesh: premium cat food, beds, collars, litter boxes and vet-trusted medicines with fast delivery from Dhaka.">
+<link rel="canonical" href="https://petzone.vercel.app/">
+
+<meta name="theme-color" content="#FFD43B">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PetZone">
+<meta property="og:title" content="PetZone | Everything your cat actually wants">
+<meta property="og:description" content="PetZone is a minimalist cat shop for Bangladesh: premium cat food, beds, collars, litter boxes and vet-trusted medicines with fast delivery from Dhaka.">
+<meta property="og:url" content="https://petzone.vercel.app/">
+<meta property="og:image" content="https://petzone.vercel.app/assets/img/og-image.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+<style type="text/tailwindcss">
+@theme {
+  --color-sun: #FFD43B;
+  --color-sun-deep: #F5B700;
+  --color-sun-soft: #FFF3B8;
+  --color-leaf: #2BB673;
+  --color-leaf-soft: #D5F5E3;
+  --color-forest: #0E5E3A;
+  --color-cream: #FFFBEA;
+  --color-ink: #1A1A1A;
+  --font-display: 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --shadow-sticker: 4px 4px 0 0 #1A1A1A;
+  --shadow-sticker-sm: 2px 2px 0 0 #1A1A1A;
+  --shadow-sticker-lg: 6px 6px 0 0 #1A1A1A;
+}</style>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"PetStore","name":"PetZone","url":"https://petzone.vercel.app","email":"hello@petzone.example","telephone":"+880 1700-000000","areaServed":"BD","priceRange":"৳৳"}</script>
+</head>
+<body class="bg-cream font-sans text-ink antialiased">
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-sun">Skip to content</a>
+
+<header class="sticky top-0 z-40 border-b-2 border-ink bg-cream/95 backdrop-blur">
+  <div class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
+    <a href="/" class="group inline-flex items-center gap-2" aria-label="PetZone home">
+<svg class="pz-logo h-11 w-11" viewBox="0 0 68 66" role="img" aria-label="PetZone logo" xmlns="http://www.w3.org/2000/svg">
+  <path class="pz-tail" d="M52 44c9-1 11-9 8-15" fill="none" stroke="#0E5E3A" stroke-width="4.5" stroke-linecap="round"/>
+  <path class="pz-pin" d="M32 3C17 3 6 14 6 28.5 6 43 19 51 32 62c13-11 26-19 26-33.500C58 14 47 3 32 3z" fill="#FFD43B" stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round"/>
+  <polygon class="pz-ear pz-ear-l" points="17,26 19,10 31,19" fill="#2BB673" stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round"/>
+  <polygon class="pz-ear pz-ear-r" points="47,26 45,10 33,19" fill="#2BB673" stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="32" cy="31" rx="15.5" ry="13" fill="#2BB673" stroke="#1A1A1A" stroke-width="3"/>
+  <ellipse class="pz-eye" cx="26" cy="30" rx="2.3" ry="3.2" fill="#1A1A1A"/>
+  <ellipse class="pz-eye" cx="38" cy="30" rx="2.3" ry="3.2" fill="#1A1A1A"/>
+  <path d="M30 35.500h4l-2 2.500z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="1.500" stroke-linejoin="round"/>
+  <path d="M32 38c-1.500 2.500-4.500 2.500-6 .5M32 38c1.500 2.500 4.500 2.500 6 .5" fill="none" stroke="#1A1A1A" stroke-width="1.800" stroke-linecap="round"/>
+  <path d="M21 35l-6-1.500M21 38l-6 1.500M43 35l6-1.500M43 38l6 1.500" stroke="#1A1A1A" stroke-width="1.500" stroke-linecap="round"/>
+</svg><span class="font-display font-extrabold tracking-tight text-2xl leading-none text-ink">Pet<span class="text-leaf">Zone</span></span></a>
+    <nav class="hidden items-center gap-1 md:flex" aria-label="Main"><a href="/" class=" font-semibold rounded-full px-4 py-2 transition bg-ink text-sun" aria-current="page">Home</a><a href="/products/" class=" font-semibold rounded-full px-4 py-2 transition hover:bg-sun-soft">Shop</a><a href="/faq/" class=" font-semibold rounded-full px-4 py-2 transition hover:bg-sun-soft">FAQ</a><a href="/policies/" class=" font-semibold rounded-full px-4 py-2 transition hover:bg-sun-soft">Policies</a></nav>
+    <div class="flex items-center gap-2">
+      <button type="button" data-cart-open class="relative inline-flex items-center gap-2 rounded-full border-2 border-ink bg-sun px-4 py-2 font-bold shadow-sticker-sm transition hover:-translate-y-0.5" aria-label="Cart">
+        <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.400 11.200a2 2 0 0 0 2 1.600h7.700a2 2 0 0 0 1.900-1.400L21 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+        <span class="hidden sm:inline">Cart</span>
+        <span data-cart-count class="grid h-6 min-w-6 place-items-center rounded-full bg-ink px-1.5 text-xs font-bold text-sun">0</span>
+      </button>
+      <button type="button" data-menu-toggle class="grid h-11 w-11 place-items-center rounded-full border-2 border-ink md:hidden" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">
+        <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="hidden border-t-2 border-ink bg-cream px-4 pb-4 pt-2 md:hidden" aria-label="Mobile">
+    <div class="flex flex-col gap-1"><a href="/" class="text-lg font-semibold rounded-full px-4 py-2 transition bg-ink text-sun" aria-current="page">Home</a><a href="/products/" class="text-lg font-semibold rounded-full px-4 py-2 transition hover:bg-sun-soft">Shop</a><a href="/faq/" class="text-lg font-semibold rounded-full px-4 py-2 transition hover:bg-sun-soft">FAQ</a><a href="/policies/" class="text-lg font-semibold rounded-full px-4 py-2 transition hover:bg-sun-soft">Policies</a></div>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="relative overflow-hidden border-b-2 border-ink bg-sun">
+  <div class="pz-dots absolute inset-0 opacity-40" aria-hidden="true"></div>
+  <div class="relative mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 md:grid-cols-2 md:py-20">
+    <div>
+      <p class="mb-5 inline-flex items-center gap-2 rounded-full border-2 border-ink bg-cream px-4 py-1.5 text-sm font-bold shadow-sticker-sm">🐾 Cat stuff, delivered in Dhaka &amp; beyond</p>
+      <h1 class="font-display text-5xl font-extrabold leading-[1.02] tracking-tight md:text-7xl">Everything your cat <span class="relative inline-block text-forest"><span class="relative z-10">actually</span><svg class="absolute -bottom-2 left-0 h-3 w-full text-leaf" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><path d="M0 5 Q 12 0 25 5 T 50 5 T 75 5 T 100 5" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></span> wants.</h1>
+      <p class="mt-6 max-w-lg text-lg text-ink/80">Premium food, cosy beds, safe collars, spotless litter boxes and vet-trusted medicines. Picked by cat people, shipped from Dhaka.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="/products/" class="inline-flex items-center justify-center gap-2 rounded-full border-2 border-ink bg-sun px-6 py-3 font-bold shadow-sticker transition hover:-translate-y-0.5 hover:shadow-sticker-lg active:translate-y-0 active:shadow-sticker-sm !bg-ink !text-sun">Shop all products <span aria-hidden="true">→</span></a>
+        <a href="/faq/" class="inline-flex items-center justify-center gap-2 rounded-full border-2 border-ink bg-white px-6 py-3 font-bold shadow-sticker transition hover:-translate-y-0.5 hover:shadow-sticker-lg active:translate-y-0 active:shadow-sticker-sm">How delivery works</a>
+      </div>
+      <ul class="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm font-bold">
+        <li>✓ Free delivery over ৳3,000</li><li>✓ 7-day returns</li><li>✓ bKash · Nagad · COD</li>
+      </ul>
+    </div>
+    <div class="relative mx-auto w-full max-w-md">
+      <div class="pz-blob absolute inset-4 -z-0 rounded-[40%_60%_55%_45%/50%_45%_55%_50%] border-2 border-ink bg-leaf"></div>
+      <div class="relative grid place-items-center p-10">
+<svg class="pz-logo pz-hero-logo h-64 w-64 md:h-80 md:w-80 drop-shadow-[6px_6px_0_#1A1A1A]" viewBox="0 0 68 66" role="img" aria-label="PetZone logo" xmlns="http://www.w3.org/2000/svg">
+  <path class="pz-tail" d="M52 44c9-1 11-9 8-15" fill="none" stroke="#0E5E3A" stroke-width="4.5" stroke-linecap="round"/>
+  <path class="pz-pin" d="M32 3C17 3 6 14 6 28.5 6 43 19 51 32 62c13-11 26-19 26-33.500C58 14 47 3 32 3z" fill="#FFD43B" stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round"/>
+  <polygon class="pz-ear pz-ear-l" points="17,26 19,10 31,19" fill="#2BB673" stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round"/>
+  <polygon class="pz-ear pz-ear-r" points="47,26 45,10 33,19" fill="#2BB673" stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="32" cy="31" rx="15.5" ry="13" fill="#2BB673" stroke="#1A1A1A" stroke-width="3"/>
+  <ellipse class="pz-eye" cx="26" cy="30" rx="2.3" ry="3.2" fill="#1A1A1A"/>
+  <ellipse class="pz-eye" cx="38" cy="30" rx="2.3" ry="3.2" fill="#1A1A1A"/>
+  <path d="M30 35.500h4l-2 2.500z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="1.500" stroke-linejoin="round"/>
+  <path d="M32 38c-1.500 2.500-4.500 2.500-6 .5M32 38c1.500 2.500 4.500 2.500 6 .5" fill="none" stroke="#1A1A1A" stroke-width="1.800" stroke-linecap="round"/>
+  <path d="M21 35l-6-1.500M21 38l-6 1.500M43 35l6-1.500M43 38l6 1.500" stroke="#1A1A1A" stroke-width="1.500" stroke-linecap="round"/>
+</svg></div>
+      <span class="pz-float absolute -left-2 top-6 rounded-2xl border-2 border-ink bg-cream px-3 py-2 text-sm font-bold shadow-sticker-sm">🐟 Fresh stock weekly</span>
+      <span class="pz-float pz-float-2 absolute -right-2 bottom-10 rounded-2xl border-2 border-ink bg-cream px-3 py-2 text-sm font-bold shadow-sticker-sm">💛 Vet-approved picks</span>
+    </div>
+  </div>
+</section>
+
+<div class="overflow-hidden border-b-2 border-ink bg-ink py-3 text-sun" aria-hidden="true">
+  <div class="pz-marquee flex w-max gap-10 whitespace-nowrap font-display text-lg font-bold">
+    <span>FREE DELIVERY OVER ৳3,000 ✦ DHAKA IN 1-2 DAYS ✦ VET-APPROVED PICKS ✦ bKash · NAGAD · COD ✦ 7-DAY RETURNS ✦ CAT-LOVING SUPPORT ✦</span><span>FREE DELIVERY OVER ৳3,000 ✦ DHAKA IN 1-2 DAYS ✦ VET-APPROVED PICKS ✦ bKash · NAGAD · COD ✦ 7-DAY RETURNS ✦ CAT-LOVING SUPPORT ✦</span>
+  </div>
+</div>
+
+<section class="mx-auto max-w-6xl px-4 pt-20">
+  
+<div class="mb-8 max-w-2xl">
+  <p class="mb-2 inline-block rounded-full border-2 border-ink bg-leaf-soft px-3 py-1 text-sm font-bold text-forest">Shop by need</p>
+  <h2 class="font-display text-3xl font-extrabold tracking-tight md:text-4xl">Find the good stuff fast</h2>
+  <p class="mt-3 text-lg text-ink/70">Six aisles, zero fluff.</p>
+</div>
+  <div class="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-6">
+    
+    <a href="/products/?category=food-treats" class="group flex flex-col items-center gap-2 rounded-3xl border-2 border-ink bg-sun-soft p-5 text-center shadow-sticker transition hover:-translate-y-1 hover:rotate-1 hover:shadow-sticker-lg">
+      <span class="text-4xl transition group-hover:scale-125" aria-hidden="true">🐟</span>
+      <span class="font-display font-bold leading-tight">Food &amp; Treats</span>
+      <span class="text-xs font-bold text-ink/60">4 items</span>
+    </a>
+    <a href="/products/?category=beds-furniture" class="group flex flex-col items-center gap-2 rounded-3xl border-2 border-ink bg-leaf-soft p-5 text-center shadow-sticker transition hover:-translate-y-1 hover:rotate-1 hover:shadow-sticker-lg">
+      <span class="text-4xl transition group-hover:scale-125" aria-hidden="true">🛏️</span>
+      <span class="font-display font-bold leading-tight">Beds &amp; Furniture</span>
+      <span class="text-xs font-bold text-ink/60">2 items</span>
+    </a>
+    <a href="/products/?category=collars-harnesses" class="group flex flex-col items-center gap-2 rounded-3xl border-2 border-ink bg-white p-5 text-center shadow-sticker transition hover:-translate-y-1 hover:rotate-1 hover:shadow-sticker-lg">
+      <span class="text-4xl transition group-hover:scale-125" aria-hidden="true">🔔</span>
+      <span class="font-display font-bold leading-tight">Collars &amp; Harnesses</span>
+      <span class="text-xs font-bold text-ink/60">2 items</span>
+    </a>
+    <a href="/products/?category=litter-boxes" class="group flex flex-col items-center gap-2 rounded-3xl border-2 border-ink bg-sun-soft p-5 text-center shadow-sticker transition hover:-translate-y-1 hover:rotate-1 hover:shadow-sticker-lg">
+      <span class="text-4xl transition group-hover:scale-125" aria-hidden="true">🧺</span>
+      <span class="font-display font-bold leading-tight">Litter &amp; Boxes</span>
+      <span class="text-xs font-bold text-ink/60">2 items</span>
+    </a>
+    <a href="/products/?category=health-medicine" class="group flex flex-col items-center gap-2 rounded-3xl border-2 border-ink bg-leaf-soft p-5 text-center shadow-sticker transition hover:-translate-y-1 hover:rotate-1 hover:shadow-sticker-lg">
+      <span class="text-4xl transition group-hover:scale-125" aria-hidden="true">💊</span>
+      <span class="font-display font-bold leading-tight">Health &amp; Medicine</span>
+      <span class="text-xs font-bold text-ink/60">3 items</span>
+    </a>
+    <a href="/products/?category=toys-scratchers" class="group flex flex-col items-center gap-2 rounded-3xl border-2 border-ink bg-white p-5 text-center shadow-sticker transition hover:-translate-y-1 hover:rotate-1 hover:shadow-sticker-lg">
+      <span class="text-4xl transition group-hover:scale-125" aria-hidden="true">🧶</span>
+      <span class="font-display font-bold leading-tight">Toys &amp; Scratchers</span>
+      <span class="text-xs font-bold text-ink/60">3 items</span>
+    </a>
+  </div>
+</section>
+
+<section class="mx-auto max-w-6xl px-4 pt-24">
+  <div class="flex flex-wrap items-end justify-between gap-4">
+    
+<div class="mb-8 max-w-2xl">
+  <p class="mb-2 inline-block rounded-full border-2 border-ink bg-leaf-soft px-3 py-1 text-sm font-bold text-forest">Cat-approved</p>
+  <h2 class="font-display text-3xl font-extrabold tracking-tight md:text-4xl">Featured favourites</h2>
+  
+</div>
+    <a href="/products/" class="inline-flex items-center justify-center gap-2 rounded-full border-2 border-ink bg-white px-6 py-3 font-bold shadow-sticker transition hover:-translate-y-0.5 hover:shadow-sticker-lg active:translate-y-0 active:shadow-sticker-sm mb-8">View all →</a>
+  </div>
+  <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+<article class="group flex flex-col overflow-hidden rounded-3xl border-2 border-ink bg-white shadow-sticker transition hover:-translate-y-1 hover:shadow-sticker-lg" data-product data-category="food-treats" data-price="2650" data-name="royal canin indoor adult dry cat food 2kg" data-search="royal canin indoor adult dry cat food 2kg royal canin food &amp; treats dry food indoor adult weight control">
+  <a href="/products/royal-canin-indoor-adult-dry-cat-food-2kg/" class="relative block aspect-[4/3] overflow-hidden border-b-2 border-ink bg-sun-soft" tabindex="-1" aria-hidden="true">
+    <img src="https://images.pexels.com/photos/16618557/pexels-photo-16618557.jpeg?auto=compress&cs=tinysrgb&w=800" srcset="https://images.pexels.com/photos/16618557/pexels-photo-16618557.jpeg?auto=compress&cs=tinysrgb&w=400 400w, https://images.pexels.com/photos/16618557/pexels-photo-16618557.jpeg?auto=compress&cs=tinysrgb&w=800 800w" sizes="(min-width:1024px) 22rem, (min-width:640px) 45vw, 90vw" width="800" height="600" loading="lazy" alt="Gray cat eating from a green bowl indoors" class="h-full w-full object-cover transition duration-500 group-hover:scale-105 ">
+    <div class="absolute left-3 top-3 flex flex-wrap gap-1.5"><span class="rounded-full border-2 border-ink px-2.5 py-0.5 text-xs font-bold bg-sun">-10%</span></div>
+  </a>
+  <div class="flex flex-1 flex-col gap-2 p-5">
+    <p class="text-xs font-bold uppercase tracking-wider text-forest">Royal Canin &middot; Food &amp; Treats</p>
+    <h3 class="font-display text-lg font-bold leading-snug"><a href="/products/royal-canin-indoor-adult-dry-cat-food-2kg/" class="hover:underline">Royal Canin Indoor Adult Dry Cat Food 2kg</a></h3>
+    <p class="text-sm"><span class="text-sun-deep" aria-hidden="true">★★★★★<span class="text-ink/20"></span></span> <span class="text-ink/60">4.8 (126)</span></p>
+    <div class="mt-auto flex items-end justify-between gap-3 pt-3">
+      <p class="font-display text-2xl font-extrabold">৳2,650 <span class="text-sm font-medium text-ink/45 line-through">৳2,950</span></p>
+      <button type="button" data-add data-id="P001" data-name="Royal Canin Indoor Adult Dry Cat Food 2kg"  class="shrink-0 whitespace-nowrap rounded-full border-2 border-ink bg-sun px-4 py-2 text-sm font-bold transition hover:bg-sun-deep disabled:cursor-not-allowed disabled:bg-ink/10 disabled:text-ink/40" aria-label="Add Royal Canin Indoor Adult Dry Cat Food 2kg to cart">Add +</button>
+    </div>
+  </div>
+</article>
+<article class="group flex flex-col overflow-hidden rounded-3xl border-2 border-ink bg-white shadow-sticker transition hover:-translate-y-1 hover:shadow-sticker-lg" data-product data-category="food-treats" data-price="175" data-name="royal canin instinctive gravy wet pouch 85g" data-search="royal canin instinctive gravy wet pouch 85g royal canin food &amp; treats wet food pouch gravy hydration">
+  <a href="/products/royal-canin-instinctive-gravy-wet-pouch-85g/" class="relative block aspect-[4/3] overflow-hidden border-b-2 border-ink bg-sun-soft" tabindex="-1" aria-hidden="true">
+    <img src="https://images.pexels.com/photos/39280321/pexels-photo-39280321.jpeg?auto=compress&cs=tinysrgb&w=800" srcset="https://images.pexels.com/photos/39280321/pexels-photo-39280321.jpeg?auto=compress&cs=tinysrgb&w=400 400w, https://images.pexels.com/photos/39280321/pexels-photo-39280321.jpeg?auto=compress&cs=tinysrgb&w=800 800w" sizes="(min-width:1024px) 22rem, (min-width:640px) 45vw, 90vw" width="800" height="600" loading="lazy" alt="Tabby cat with green eyes eating wet food" class="h-full w-full object-cover transition duration-500 group-hover:scale-105 ">
+    <div class="absolute left-3 top-3 flex flex-wrap gap-1.5"></div>
+  </a>
+  <div class="flex flex-1 flex-col gap-2 p-5">
+    <p class="text-xs font-bold uppercase tracking-wider text-forest">Royal Canin &middot; Food &amp; Treats</p>
+    <h3 class="font-display text-lg font-bold leading-snug"><a href="/products/royal-canin-instinctive-gravy-wet-pouch-85g/" class="hover:underline">Royal Canin Instinctive Gravy Wet Pouch 85g</a></h3>
+    <p class="text-sm"><span class="text-sun-deep" aria-hidden="true">★★★★★<span class="text-ink/20"></span></span> <span class="text-ink/60">4.7 (84)</span></p>
+    <div class="mt-auto flex items-end justify-between gap-3 pt-3">
+      <p class="font-display text-2xl font-extrabold">৳175</p>
+      <button type="button" data-add data-id="P004" data-name="Royal Canin Instinctive Gravy Wet Pouch 85g"  class="shrink-0 whitespace-nowrap rounded-full border-2 border-ink bg-sun px-4 py-2 text-sm font-bold transition hover:bg-sun-deep disabled:cursor-not-allowed disabled:bg-ink/10 disabled:text-ink/40" aria-label="Add Royal Canin Instinctive Gravy Wet Pouch 85g to cart">Add +</button>
+    </div>
+  </div>
+</article>
+<article class="group flex flex-col overflow-hidden rounded-3xl border-2 border-ink bg-white shadow-sticker transition hover:-translate-y-1 hover:shadow-sticker-lg" data-product data-category="beds-furniture" data-price="1450" data-name="cozy donut plush cat bed (medium)" data-search="cozy donut plush cat bed (medium) petzone beds &amp; furniture bed calming plush washable">
+  <a href="/products/cozy-donut-plush-cat-bed-medium/" class="relative block aspect-[4/3] overflow-hidden border-b-2 border-ink bg-sun-soft" tabindex="-1" aria-hidden="true">
+    <img src="https://images.pexels.com/photos/37484008/pexels-photo-37484008.jpeg?auto=compress&cs=tinysrgb&w=800" srcset="https://images.pexels.com/photos/37484008/pexels-photo-37484008.jpeg?auto=compress&cs=tinysrgb&w=400 400w, https://images.pexels.com/photos/37484008/pexels-photo-37484008.jpeg?auto=compress&cs=tinysrgb&w=800 800w" sizes="(min-width:1024px) 22rem, (min-width:640px) 45vw, 90vw" width="800" height="600" loading="lazy" alt="Tabby cat napping on a pink pet bed" class="h-full w-full object-cover transition duration-500 group-hover:scale-105 ">
+    <div class="absolute left-3 top-3 flex flex-wrap gap-1.5"><span class="rounded-full border-2 border-ink px-2.5 py-0.5 text-xs font-bold bg-sun">-12%</span></div>
+  </a>
+  <div class="flex flex-1 flex-col gap-2 p-5">
+    <p class="text-xs font-bold uppercase tracking-wider text-forest">PetZone &middot; Beds &amp; Furniture</p>
+    <h3 class="font-display text-lg font-bold leading-snug"><a href="/products/cozy-donut-plush-cat-bed-medium/" class="hover:underline">Cozy Donut Plush Cat Bed (Medium)</a></h3>
+    <p class="text-sm"><span class="text-sun-deep" aria-hidden="true">★★★★★<span class="text-ink/20"></span></span> <span class="text-ink/60">4.9 (63)</span></p>
+    <div class="mt-auto flex items-end justify-between gap-3 pt-3">
+      <p class="font-display text-2xl font-extrabold">৳1,450 <span class="text-sm font-medium text-ink/45 line-through">৳1,650</span></p>
+      <button type="button" data-add data-id="P005" data-name="Cozy Donut Plush Cat Bed (Medium)"  class="shrink-0 whitespace-nowrap rounded-full border-2 border-ink bg-sun px-4 py-2 text-sm font-bold transition hover:bg-sun-deep disabled:cursor-not-allowed disabled:bg-ink/10 disabled:text-ink/40" aria-label="Add Cozy Donut Plush Cat Bed (Medium) to cart">Add +</button>
+    </div>
+  </div>
+</article>
+<article class="group flex flex-col overflow-hidden rounded-3xl border-2 border-ink bg-white shadow-sticker transition hover:-translate-y-1 hover:shadow-sticker-lg" data-product data-category="litter-boxes" data-price="1850" data-name="hooded cat litter box (large)" data-search="hooded cat litter box (large) petzone litter &amp; boxes litter box hooded odour control">
+  <a href="/products/hooded-cat-litter-box-large/" class="relative block aspect-[4/3] overflow-hidden border-b-2 border-ink bg-sun-soft" tabindex="-1" aria-hidden="true">
+    <img src="https://images.pexels.com/photos/13705497/pexels-photo-13705497.jpeg?auto=compress&cs=tinysrgb&w=800" srcset="https://images.pexels.com/photos/13705497/pexels-photo-13705497.jpeg?auto=compress&cs=tinysrgb&w=400 400w, https://images.pexels.com/photos/13705497/pexels-photo-13705497.jpeg?auto=compress&cs=tinysrgb&w=800 800w" sizes="(min-width:1024px) 22rem, (min-width:640px) 45vw, 90vw" width="800" height="600" loading="lazy" alt="Cat stepping out of a litter box beside a plant" class="h-full w-full object-cover transition duration-500 group-hover:scale-105 ">
+    <div class="absolute left-3 top-3 flex flex-wrap gap-1.5"><span class="rounded-full border-2 border-ink px-2.5 py-0.5 text-xs font-bold bg-sun">-12%</span></div>
+  </a>
+  <div class="flex flex-1 flex-col gap-2 p-5">
+    <p class="text-xs font-bold uppercase tracking-wider text-forest">PetZone &middot; Litter &amp; Boxes</p>
+    <h3 class="font-display text-lg font-bold leading-snug"><a href="/products/hooded-cat-litter-box-large/" class="hover:underline">Hooded Cat Litter Box (Large)</a></h3>
+    <p class="text-sm"><span class="text-sun-deep" aria-hidden="true">★★★★★<span class="text-ink/20"></span></span> <span class="text-ink/60">4.6 (71)</span></p>
+    <div class="mt-auto flex items-end justify-between gap-3 pt-3">
+      <p class="font-display text-2xl font-extrabold">৳1,850 <span class="text-sm font-medium text-ink/45 line-through">৳2,100</span></p>
+      <button type="button" data-add data-id="P009" data-name="Hooded Cat Litter Box (Large)"  class="shrink-0 whitespace-nowrap rounded-full border-2 border-ink bg-sun px-4 py-2 text-sm font-bold transition hover:bg-sun-deep disabled:cursor-not-allowed disabled:bg-ink/10 disabled:text-ink/40" aria-label="Add Hooded Cat Litter Box (Large) to cart">Add +</button>
+    </div>
+  </div>
+</article>
+<article class="group flex flex-col overflow-hidden rounded-3xl border-2 border-ink bg-white shadow-sticker transition hover:-translate-y-1 hover:shadow-sticker-lg" data-product data-category="toys-scratchers" data-price="1150" data-name="sisal cat scratching post 60cm" data-search="sisal cat scratching post 60cm petzone toys &amp; scratchers scratcher sisal post">
+  <a href="/products/sisal-cat-scratching-post-60cm/" class="relative block aspect-[4/3] overflow-hidden border-b-2 border-ink bg-sun-soft" tabindex="-1" aria-hidden="true">
+    <img src="https://images.pexels.com/photos/18237393/pexels-photo-18237393.jpeg?auto=compress&cs=tinysrgb&w=800" srcset="https://images.pexels.com/photos/18237393/pexels-photo-18237393.jpeg?auto=compress&cs=tinysrgb&w=400 400w, https://images.pexels.com/photos/18237393/pexels-photo-18237393.jpeg?auto=compress&cs=tinysrgb&w=800 800w" sizes="(min-width:1024px) 22rem, (min-width:640px) 45vw, 90vw" width="800" height="600" loading="lazy" alt="Fluffy cat playing on an indoor scratching post" class="h-full w-full object-cover transition duration-500 group-hover:scale-105 ">
+    <div class="absolute left-3 top-3 flex flex-wrap gap-1.5"></div>
+  </a>
+  <div class="flex flex-1 flex-col gap-2 p-5">
+    <p class="text-xs font-bold uppercase tracking-wider text-forest">PetZone &middot; Toys &amp; Scratchers</p>
+    <h3 class="font-display text-lg font-bold leading-snug"><a href="/products/sisal-cat-scratching-post-60cm/" class="hover:underline">Sisal Cat Scratching Post 60cm</a></h3>
+    <p class="text-sm"><span class="text-sun-deep" aria-hidden="true">★★★★★<span class="text-ink/20"></span></span> <span class="text-ink/60">4.7 (92)</span></p>
+    <div class="mt-auto flex items-end justify-between gap-3 pt-3">
+      <p class="font-display text-2xl font-extrabold">৳1,150</p>
+      <button type="button" data-add data-id="P014" data-name="Sisal Cat Scratching Post 60cm"  class="shrink-0 whitespace-nowrap rounded-full border-2 border-ink bg-sun px-4 py-2 text-sm font-bold transition hover:bg-sun-deep disabled:cursor-not-allowed disabled:bg-ink/10 disabled:text-ink/40" aria-label="Add Sisal Cat Scratching Post 60cm to cart">Add +</button>
+    </div>
+  </div>
+</article>
+<article class="group flex flex-col overflow-hidden rounded-3xl border-2 border-ink bg-white shadow-sticker transition hover:-translate-y-1 hover:shadow-sticker-lg" data-product data-category="toys-scratchers" data-price="280" data-name="feather wand &amp; catnip mouse set" data-search="feather wand &amp; catnip mouse set petzone toys &amp; scratchers toy wand catnip interactive">
+  <a href="/products/feather-wand-and-catnip-mouse-set/" class="relative block aspect-[4/3] overflow-hidden border-b-2 border-ink bg-sun-soft" tabindex="-1" aria-hidden="true">
+    <img src="https://images.pexels.com/photos/38151510/pexels-photo-38151510.jpeg?auto=compress&cs=tinysrgb&w=800" srcset="https://images.pexels.com/photos/38151510/pexels-photo-38151510.jpeg?auto=compress&cs=tinysrgb&w=400 400w, https://images.pexels.com/photos/38151510/pexels-photo-38151510.jpeg?auto=compress&cs=tinysrgb&w=800 800w" sizes="(min-width:1024px) 22rem, (min-width:640px) 45vw, 90vw" width="800" height="600" loading="lazy" alt="Gray cat playing with a feather toy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105 ">
+    <div class="absolute left-3 top-3 flex flex-wrap gap-1.5"></div>
+  </a>
+  <div class="flex flex-1 flex-col gap-2 p-5">
+    <p class="text-xs font-bold uppercase tracking-wider text-forest">PetZone &middot; Toys &amp; Scratchers</p>
+    <h3 class="font-display text-lg font-bold leading-snug"><a href="/products/feather-wand-and-catnip-mouse-set/" class="hover:underline">Feather Wand &amp; Catnip Mouse Set</a></h3>
+    <p class="text-sm"><span class="text-sun-deep" aria-hidden="true">★★★★★<span class="text-ink/20"></span></span> <span class="text-ink/60">4.8 (134)</span></p>
+    <div class="mt-auto flex items-end justify-between gap-3 pt-3">
+      <p class="font-display text-2xl font-extrabold">৳280</p>
+      <button type="button" data-add data-id="P016" data-name="Feather Wand &amp; Catnip Mouse Set"  class="shrink-0 whitespace-nowrap rounded-full border-2 border-ink bg-sun px-4 py-2 text-sm font-bold transition hover:bg-sun-deep disabled:cursor-not-allowed disabled:bg-ink/10 disabled:text-ink/40" aria-label="Add Feather Wand &amp; Catnip Mouse Set to cart">Add +</button>
+    </div>
+  </div>
+</article></div>
+</section>
+
+<section class="mx-auto max-w-6xl px-4 pt-24">
+  
+<div class="mb-8 max-w-2xl">
+  <p class="mb-2 inline-block rounded-full border-2 border-ink bg-leaf-soft px-3 py-1 text-sm font-bold text-forest">Why PetZone</p>
+  <h2 class="font-display text-3xl font-extrabold tracking-tight md:text-4xl">Small shop, big purr</h2>
+  
+</div>
+  <div class="grid gap-5 md:grid-cols-3">
+    <div class="rounded-3xl border-2 border-ink bg-sun-soft p-7 shadow-sticker"><div class="text-4xl" aria-hidden="true">🚚</div><h3 class="mt-3 font-display text-xl font-bold">Fast, honest delivery</h3><p class="mt-2 text-ink/75">Dhaka in 1 to 2 days for ৳70, rest of Bangladesh in 3 to 5 days for ৳130. Free over ৳3,000.</p></div><div class="rounded-3xl border-2 border-ink bg-leaf-soft p-7 shadow-sticker"><div class="text-4xl" aria-hidden="true">🩺</div><h3 class="mt-3 font-display text-xl font-bold">Vet-minded picks</h3><p class="mt-2 text-ink/75">We stock food and medicine vets actually recommend, and say clearly when to ask a vet first.</p></div><div class="rounded-3xl border-2 border-ink bg-white p-7 shadow-sticker"><div class="text-4xl" aria-hidden="true">💳</div><h3 class="mt-3 font-display text-xl font-bold">Pay your way</h3><p class="mt-2 text-ink/75">bKash, Nagad, cards via SSLCommerz or cash on delivery. No surprises at checkout.</p></div>
+  </div>
+</section>
+
+<section class="mx-auto max-w-6xl px-4 pt-24">
+  
+<div class="mb-8 max-w-2xl">
+  <p class="mb-2 inline-block rounded-full border-2 border-ink bg-leaf-soft px-3 py-1 text-sm font-bold text-forest">Happy customers</p>
+  <h2 class="font-display text-3xl font-extrabold tracking-tight md:text-4xl">Cats approve. So do their humans.</h2>
+  
+</div>
+  <div class="grid gap-5 md:grid-cols-3">
+    
+    <figure class="rounded-3xl border-2 border-ink bg-white p-7 shadow-sticker ">
+      <div class="text-sun-deep" aria-hidden="true">★★★★★</div>
+      <blockquote class="mt-3 text-lg leading-snug">“Mishti is fussy about wet food and the pouches always arrive fresh. bKash checkout took ten seconds.”</blockquote>
+      <figcaption class="mt-5 text-sm font-bold">Nusrat Jahan <span class="font-medium text-ink/60">· Dhanmondi · cat parent of Mishti</span></figcaption>
+    </figure>
+    <figure class="rounded-3xl border-2 border-ink bg-white p-7 shadow-sticker md:-rotate-1">
+      <div class="text-sun-deep" aria-hidden="true">★★★★★</div>
+      <blockquote class="mt-3 text-lg leading-snug">“Coco and Pepper destroyed every toy I bought until I found the wand set. Two weeks and still going.”</blockquote>
+      <figcaption class="mt-5 text-sm font-bold">Maliha Chowdhury <span class="font-medium text-ink/60">· Uttara · cat parent of Coco</span></figcaption>
+    </figure>
+    <figure class="rounded-3xl border-2 border-ink bg-white p-7 shadow-sticker md:rotate-1">
+      <div class="text-sun-deep" aria-hidden="true">★★★★★</div>
+      <blockquote class="mt-3 text-lg leading-snug">“Three cats, one subscription-sized order every month. Delivery to Banani is next day, every time.”</blockquote>
+      <figcaption class="mt-5 text-sm font-bold">Tasnim Karim <span class="font-medium text-ink/60">· Banani · cat parent of Mochi</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="mx-auto max-w-3xl px-4 pt-24">
+  
+<div class="mb-8 max-w-2xl">
+  <p class="mb-2 inline-block rounded-full border-2 border-ink bg-leaf-soft px-3 py-1 text-sm font-bold text-forest">Quick answers</p>
+  <h2 class="font-display text-3xl font-extrabold tracking-tight md:text-4xl">Questions we get a lot</h2>
+  
+</div>
+  <div class="space-y-3">
+    
+    <details class="group rounded-2xl border-2 border-ink bg-white p-5 shadow-sticker-sm open:bg-sun-soft">
+      <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg font-bold">How much does delivery cost?<span class="grid h-7 w-7 shrink-0 place-items-center rounded-full border-2 border-ink bg-sun text-lg transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+      <p class="mt-3 text-ink/80">Delivery is BDT 70 inside Dhaka city and BDT 130 everywhere else in Bangladesh. Orders with a subtotal of BDT 3,000 or more ship free anywhere in Bangladesh.</p>
+    </details>
+    <details class="group rounded-2xl border-2 border-ink bg-white p-5 shadow-sticker-sm open:bg-sun-soft">
+      <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg font-bold">How long does delivery take?<span class="grid h-7 w-7 shrink-0 place-items-center rounded-full border-2 border-ink bg-sun text-lg transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+      <p class="mt-3 text-ink/80">We dispatch orders on the next business day. Inside Dhaka city, delivery usually takes 1 to 2 business days from dispatch. Outside Dhaka it takes 3 to 5 business days. Fridays and public holidays are not counted as business days.</p>
+    </details>
+    <details class="group rounded-2xl border-2 border-ink bg-white p-5 shadow-sticker-sm open:bg-sun-soft">
+      <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg font-bold">Which payment methods do you accept?<span class="grid h-7 w-7 shrink-0 place-items-center rounded-full border-2 border-ink bg-sun text-lg transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+      <p class="mt-3 text-ink/80">bKash, Nagad, debit and credit cards (via SSLCommerz) and Cash on Delivery (COD). bKash, Nagad and card payments are charged when you place the order. COD is paid in cash to the courier when the parcel arrives.</p>
+    </details>
+    <details class="group rounded-2xl border-2 border-ink bg-white p-5 shadow-sticker-sm open:bg-sun-soft">
+      <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg font-bold">What is your return policy?<span class="grid h-7 w-7 shrink-0 place-items-center rounded-full border-2 border-ink bg-sun text-lg transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+      <p class="mt-3 text-ink/80">You can return an item within 7 days of delivery if it is damaged, defective or not what you ordered. Items must be unused and in original packaging. Contact support with your order number and a photo of the problem to start a return.</p>
+    </details>
+  </div>
+  <p class="mt-6"><a href="/faq/" class="font-bold underline decoration-leaf decoration-4 underline-offset-4 hover:text-forest">See all FAQs →</a></p>
+</section>
+
+<section class="mx-auto max-w-6xl px-4 pt-24">
+  <div class="grid items-center gap-6 rounded-[2rem] border-2 border-ink bg-leaf p-8 shadow-sticker-lg md:grid-cols-2 md:p-12">
+    <div>
+      <h2 class="font-display text-3xl font-extrabold text-cream md:text-4xl">Get 10% off with MEOW10</h2>
+      <p class="mt-2 text-cream/90">Use code <strong class="rounded bg-sun px-1.5 text-ink">MEOW10</strong> on orders over ৳1,500 (max ৳300 off). Join the list for restock news and cat-care tips.</p>
+    </div>
+    <form data-newsletter class="flex flex-col gap-3 sm:flex-row">
+      <label class="sr-only" for="nl-email">Email address</label>
+      <input id="nl-email" type="email" required placeholder="you@example.com" class="min-w-0 flex-1 rounded-full border-2 border-ink bg-white px-5 py-3 outline-none focus:ring-4 focus:ring-sun">
+      <button class="inline-flex items-center justify-center gap-2 rounded-full border-2 border-ink bg-sun px-6 py-3 font-bold shadow-sticker transition hover:-translate-y-0.5 hover:shadow-sticker-lg active:translate-y-0 active:shadow-sticker-sm" type="submit">Join the list</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="mt-24 border-t-2 border-ink bg-ink text-cream">
+  <div class="mx-auto grid max-w-6xl gap-10 px-4 py-14 md:grid-cols-4">
+    <div class="md:col-span-2">
+      <div class="inline-flex items-center gap-2 rounded-2xl bg-cream px-3 py-2">
+<svg class="pz-logo h-10 w-10" viewBox="0 0 68 66" role="img" aria-label="PetZone logo" xmlns="http://www.w3.org/2000/svg">
+  <path class="pz-tail" d="M52 44c9-1 11-9 8-15" fill="none" stroke="#0E5E3A" stroke-width="4.5" stroke-linecap="round"/>
+  <path class="pz-pin" d="M32 3C17 3 6 14 6 28.5 6 43 19 51 32 62c13-11 26-19 26-33.500C58 14 47 3 32 3z" fill="#FFD43B" stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round"/>
+  <polygon class="pz-ear pz-ear-l" points="17,26 19,10 31,19" fill="#2BB673" stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round"/>
+  <polygon class="pz-ear pz-ear-r" points="47,26 45,10 33,19" fill="#2BB673" stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="32" cy="31" rx="15.5" ry="13" fill="#2BB673" stroke="#1A1A1A" stroke-width="3"/>
+  <ellipse class="pz-eye" cx="26" cy="30" rx="2.3" ry="3.2" fill="#1A1A1A"/>
+  <ellipse class="pz-eye" cx="38" cy="30" rx="2.3" ry="3.2" fill="#1A1A1A"/>
+  <path d="M30 35.500h4l-2 2.500z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="1.500" stroke-linejoin="round"/>
+  <path d="M32 38c-1.500 2.500-4.500 2.500-6 .5M32 38c1.500 2.500 4.500 2.500 6 .5" fill="none" stroke="#1A1A1A" stroke-width="1.800" stroke-linecap="round"/>
+  <path d="M21 35l-6-1.500M21 38l-6 1.500M43 35l6-1.500M43 38l6 1.500" stroke="#1A1A1A" stroke-width="1.500" stroke-linecap="round"/>
+</svg><span class="font-display font-extrabold tracking-tight text-2xl leading-none text-ink">Pet<span class="text-leaf">Zone</span></span></div>
+      <p class="mt-4 max-w-sm text-cream/80">Food, beds, collars, litter boxes and medicines for happy cats across Bangladesh. Delivered from Dhaka.</p>
+      <p class="mt-4 text-sm text-cream/60">Sat to Thu, 10:00 to 20:00 &middot; +880 1700-000000<br>hello@petzone.example</p>
+    </div>
+    <div>
+      <h2 class="font-display text-lg font-bold text-sun">Shop</h2>
+      <ul class="mt-3 space-y-2 text-cream/80">
+        <li><a class="hover:text-sun" href="/products/">All products</a></li>
+        <li><a class="hover:text-sun" href="/products/?category=food-treats">Food &amp; treats</a></li>
+        <li><a class="hover:text-sun" href="/products/?category=litter-boxes">Litter &amp; boxes</a></li>
+        <li><a class="hover:text-sun" href="/products/?category=health-medicine">Health &amp; medicine</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="font-display text-lg font-bold text-sun">Help</h2>
+      <ul class="mt-3 space-y-2 text-cream/80">
+        <li><a class="hover:text-sun" href="/faq/">FAQ</a></li>
+        <li><a class="hover:text-sun" href="/policies/">Terms &amp; policies</a></li>
+        <li><a class="hover:text-sun" href="/policies/#shipping">Shipping</a></li>
+        <li><a class="hover:text-sun" href="/policies/#returns">Returns &amp; refunds</a></li>
+        <li><a class="hover:text-sun" href="/sitemap/">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-cream/15 px-4 py-5 text-center text-sm text-cream/60">
+    &copy; 2026 PetZone. A demo store: products, people and payments are mock data. Photos from <a class="underline hover:text-sun" href="https://www.pexels.com" rel="noopener">Pexels</a>.
+  </div>
+</footer>
+
+<div data-toast role="status" aria-live="polite" class="pointer-events-none fixed inset-x-0 bottom-6 z-50 mx-auto w-fit max-w-[90vw] translate-y-24 rounded-full border-2 border-ink bg-sun px-5 py-3 font-bold opacity-0 shadow-sticker transition duration-300"></div>
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>

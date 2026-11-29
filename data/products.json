@@ -1,0 +1,815 @@
+{
+  "currency": "BDT",
+  "categories": [
+    {
+      "slug": "food-treats",
+      "name": "Food & Treats",
+      "emoji": "🐟",
+      "blurb": "Dry kibble, wet pouches and tasty treats."
+    },
+    {
+      "slug": "beds-furniture",
+      "name": "Beds & Furniture",
+      "emoji": "🛏️",
+      "blurb": "Cozy spots for serious napping."
+    },
+    {
+      "slug": "collars-harnesses",
+      "name": "Collars & Harnesses",
+      "emoji": "🔔",
+      "blurb": "Safe, stylish ways to walk and tag your cat."
+    },
+    {
+      "slug": "litter-boxes",
+      "name": "Litter & Boxes",
+      "emoji": "🧺",
+      "blurb": "Clean, low-odour litter solutions."
+    },
+    {
+      "slug": "health-medicine",
+      "name": "Health & Medicine",
+      "emoji": "💊",
+      "blurb": "Deworming, flea control and grooming care."
+    },
+    {
+      "slug": "toys-scratchers",
+      "name": "Toys & Scratchers",
+      "emoji": "🧶",
+      "blurb": "Play, pounce and scratch the right things."
+    }
+  ],
+  "products": [
+    {
+      "id": "P001",
+      "slug": "royal-canin-indoor-adult-dry-cat-food-2kg",
+      "sku": "PZ-FD-001",
+      "name": "Royal Canin Indoor Adult Dry Cat Food 2kg",
+      "brand": "Royal Canin",
+      "category": "food-treats",
+      "short_description": "Balanced dry food for adult indoor cats, with fibre for healthy digestion and less litter-box odour.",
+      "description": "Royal Canin Indoor Adult is made for cats aged 1 to 7 years who live mostly indoors. A tailored fibre blend supports digestion and helps reduce stool odour, while controlled calories help keep indoor cats at a healthy weight. Small, easy-to-chew kibble suits most adult cats. Feed according to the pack guide and always provide fresh water.",
+      "price_bdt": 2650,
+      "compare_at_price_bdt": 2950,
+      "stock_quantity": 38,
+      "specs": {
+        "Weight": "2 kg",
+        "Life stage": "Adult (1-7 years)",
+        "Form": "Dry kibble",
+        "Main protein": "Poultry",
+        "Country of origin": "France"
+      },
+      "tags": [
+        "dry food",
+        "indoor",
+        "adult",
+        "weight control"
+      ],
+      "rating": 4.8,
+      "review_count": 126,
+      "featured": true,
+      "images": [
+        {
+          "url": "https://images.pexels.com/photos/16618557/pexels-photo-16618557.jpeg",
+          "alt": "Gray cat eating from a green bowl indoors",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/cat-with-food-16618557/",
+          "photographer": "Eduardo López"
+        },
+        {
+          "url": "https://images.pexels.com/photos/27130348/pexels-photo-27130348.jpeg",
+          "alt": "Close-up of a tabby cat eating dry kibble",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/close-up-of-a-cat-eating-cat-food-27130348/",
+          "photographer": "Ömer Taha Çetin"
+        },
+        {
+          "url": "https://images.pexels.com/photos/31799670/pexels-photo-31799670.jpeg",
+          "alt": "House cat eating dry pet food",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/domestic-cat-eating-dry-food-outdoors-31799670/",
+          "photographer": "Ceyda Sefer"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "slug": "whiskas-adult-tuna-dry-cat-food-1-2kg",
+      "sku": "PZ-FD-002",
+      "name": "Whiskas Adult Tuna Dry Cat Food 1.2kg",
+      "brand": "Whiskas",
+      "category": "food-treats",
+      "short_description": "Everyday complete dry food with tuna flavour for adult cats.",
+      "description": "Whiskas Adult Tuna is a complete, balanced dry food for cats over one year old. It has omega-3 and omega-6 for a glossy coat, vitamin A for healthy eyes and calcium for strong bones. A budget-friendly everyday choice that most cats accept readily. Serve with fresh water at all times.",
+      "price_bdt": 850,
+      "stock_quantity": 74,
+      "specs": {
+        "Weight": "1.2 kg",
+        "Life stage": "Adult (1+ years)",
+        "Form": "Dry kibble",
+        "Flavour": "Tuna",
+        "Country of origin": "Thailand"
+      },
+      "tags": [
+        "dry food",
+        "tuna",
+        "adult",
+        "budget"
+      ],
+      "rating": 4.4,
+      "review_count": 211,
+      "featured": false,
+      "images": [
+        {
+          "url": "https://images.pexels.com/photos/5822458/pexels-photo-5822458.jpeg",
+          "alt": "Tabby cat eating from a pink dish",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/close-up-shot-of-a-cat-5822458/",
+          "photographer": "Romina BM"
+        },
+        {
+          "url": "https://images.pexels.com/photos/16112165/pexels-photo-16112165.jpeg",
+          "alt": "Domestic cat enjoying a meal outdoors",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/close-up-of-a-cat-eating-cat-food-16112165/",
+          "photographer": "Doğu Tuncer"
+        },
+        {
+          "url": "https://images.pexels.com/photos/31799670/pexels-photo-31799670.jpeg",
+          "alt": "House cat eating dry pet food",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/domestic-cat-eating-dry-food-outdoors-31799670/",
+          "photographer": "Ceyda Sefer"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "slug": "me-o-adult-mackerel-dry-cat-food-1-1kg",
+      "sku": "PZ-FD-003",
+      "name": "Me-O Adult Mackerel Dry Cat Food 1.1kg",
+      "brand": "Me-O",
+      "category": "food-treats",
+      "short_description": "Crunchy mackerel-flavour kibble with taurine for heart and eye health.",
+      "description": "Me-O Adult Mackerel is a complete diet for adult cats, enriched with taurine for heart and eye health and with vitamins and minerals for everyday wellness. The kibble is crunchy to help keep teeth clean. A popular, well-priced pick that picky eaters often enjoy.",
+      "price_bdt": 800,
+      "stock_quantity": 9,
+      "specs": {
+        "Weight": "1.1 kg",
+        "Life stage": "Adult (1+ years)",
+        "Form": "Dry kibble",
+        "Flavour": "Mackerel",
+        "Country of origin": "Thailand"
+      },
+      "tags": [
+        "dry food",
+        "mackerel",
+        "adult",
+        "taurine"
+      ],
+      "rating": 4.3,
+      "review_count": 98,
+      "featured": false,
+      "images": [
+        {
+          "url": "https://images.pexels.com/photos/27130348/pexels-photo-27130348.jpeg",
+          "alt": "Close-up of a tabby cat eating dry kibble",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/close-up-of-a-cat-eating-cat-food-27130348/",
+          "photographer": "Ömer Taha Çetin"
+        },
+        {
+          "url": "https://images.pexels.com/photos/20545902/pexels-photo-20545902.jpeg",
+          "alt": "Close-up of a cat enjoying its meal",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/a-cat-eating-20545902/",
+          "photographer": "Silvio Pelegrin"
+        },
+        {
+          "url": "https://images.pexels.com/photos/5822458/pexels-photo-5822458.jpeg",
+          "alt": "Tabby cat eating from a pink dish",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/close-up-shot-of-a-cat-5822458/",
+          "photographer": "Romina BM"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "slug": "royal-canin-instinctive-gravy-wet-pouch-85g",
+      "sku": "PZ-FD-004",
+      "name": "Royal Canin Instinctive Gravy Wet Pouch 85g",
+      "brand": "Royal Canin",
+      "category": "food-treats",
+      "short_description": "Thin slices in gravy: a high-moisture wet food topper or full meal for adult cats.",
+      "description": "Thin slices in a savoury gravy make this pouch a favourite with fussy adults. High moisture content supports urinary health and hydration. Serve at room temperature, as a full meal or mixed with dry kibble. Refrigerate leftovers and use within 24 hours.",
+      "price_bdt": 175,
+      "stock_quantity": 160,
+      "specs": {
+        "Weight": "85 g",
+        "Life stage": "Adult (1+ years)",
+        "Form": "Wet pouch in gravy",
+        "Country of origin": "Thailand"
+      },
+      "tags": [
+        "wet food",
+        "pouch",
+        "gravy",
+        "hydration"
+      ],
+      "rating": 4.7,
+      "review_count": 84,
+      "featured": true,
+      "images": [
+        {
+          "url": "https://images.pexels.com/photos/39280321/pexels-photo-39280321.jpeg",
+          "alt": "Tabby cat with green eyes eating wet food",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/close-up-of-tabby-cat-eating-wet-food-outdoors-39280321/",
+          "photographer": "Hanifi Sarıkaya"
+        },
+        {
+          "url": "https://images.pexels.com/photos/16112165/pexels-photo-16112165.jpeg",
+          "alt": "Domestic cat enjoying a meal outdoors",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/close-up-of-a-cat-eating-cat-food-16112165/",
+          "photographer": "Doğu Tuncer"
+        },
+        {
+          "url": "https://images.pexels.com/photos/20545902/pexels-photo-20545902.jpeg",
+          "alt": "Close-up of a cat enjoying its meal",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/a-cat-eating-20545902/",
+          "photographer": "Silvio Pelegrin"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "slug": "cozy-donut-plush-cat-bed-medium",
+      "sku": "PZ-BD-005",
+      "name": "Cozy Donut Plush Cat Bed (Medium)",
+      "brand": "PetZone",
+      "category": "beds-furniture",
+      "short_description": "Soft, round calming bed with raised rim for curling up.",
+      "description": "A round, deep-pile plush bed with a raised rim that lets cats curl up and feel secure. The non-slip base keeps it in place on tiled floors and the whole bed is machine washable at 30 degrees. Fits cats up to 6 kg.",
+      "price_bdt": 1450,
+      "compare_at_price_bdt": 1650,
+      "stock_quantity": 21,
+      "specs": {
+        "Diameter": "50 cm",
+        "Material": "Plush polyester, PP cotton filling",
+        "Colours": "Cream, Mustard",
+        "Washable": "Machine wash, 30 degrees",
+        "Max cat weight": "6 kg"
+      },
+      "tags": [
+        "bed",
+        "calming",
+        "plush",
+        "washable"
+      ],
+      "rating": 4.9,
+      "review_count": 63,
+      "featured": true,
+      "images": [
+        {
+          "url": "https://images.pexels.com/photos/37484008/pexels-photo-37484008.jpeg",
+          "alt": "Tabby cat napping on a pink pet bed",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/cozy-cat-napping-on-worn-pink-bed-indoors-37484008/",
+          "photographer": "Hatice Dikçe"
+        },
+        {
+          "url": "https://images.pexels.com/photos/2246799/pexels-photo-2246799.jpeg",
+          "alt": "Grey and white cat relaxing in a round bed",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/silver-tabby-cat-on-round-cardboard-tube-2246799/",
+          "photographer": "Ethan Brooke"
+        },
+        {
+          "url": "https://images.pexels.com/photos/14599900/pexels-photo-14599900.jpeg",
+          "alt": "Fluffy cat sleeping curled up on a soft bed",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/cat-sleeping-in-bed-14599900/",
+          "photographer": "Anete Lusina"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "slug": "window-perch-cat-hammock",
+      "sku": "PZ-BD-006",
+      "name": "Window Perch Cat Hammock",
+      "brand": "PetZone",
+      "category": "beds-furniture",
+      "short_description": "Suction-cup window hammock for sunbathing and bird-watching.",
+      "description": "Mounts to any smooth glass window with four heavy-duty suction cups. Gives your cat a sunny seat with a view. The cover is removable and washable. Holds up to 8 kg. Check the suction cups are firmly attached before each use.",
+      "price_bdt": 1250,
+      "stock_quantity": 14,
+      "specs": {
+        "Size": "55 x 35 cm",
+        "Material": "Oxford fabric with steel frame",
+        "Max cat weight": "8 kg",
+        "Mounting": "4 suction cups (included)"
+      },
+      "tags": [
+        "perch",
+        "window",
+        "hammock",
+        "sun"
+      ],
+      "rating": 4.6,
+      "review_count": 37,
+      "featured": false,
+      "images": [
+        {
+          "url": "https://images.pexels.com/photos/7725978/pexels-photo-7725978.jpeg",
+          "alt": "Two tabby cats resting on a window perch",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/an-orange-and-gray-tabby-cat-on-a-container-by-the-glass-window-7725978/",
+          "photographer": "Arina Krasnikova"
+        },
+        {
+          "url": "https://images.pexels.com/photos/12916839/pexels-photo-12916839.jpeg",
+          "alt": "Tabby cat relaxing in a hammock by a window",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/photo-of-cat-laying-on-a-hammock-12916839/",
+          "photographer": "Aykut Öner"
+        },
+        {
+          "url": "https://images.pexels.com/photos/13516973/pexels-photo-13516973.jpeg",
+          "alt": "Cat sitting by a window",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/a-cat-sitting-by-a-window-13516973/",
+          "photographer": "Daka"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "slug": "breakaway-safety-cat-collar-with-bell",
+      "sku": "PZ-CL-007",
+      "name": "Breakaway Safety Cat Collar with Bell",
+      "brand": "PetZone",
+      "category": "collars-harnesses",
+      "short_description": "Quick-release nylon collar with a bell and ID-tag ring.",
+      "description": "A lightweight nylon collar with a quick-release safety buckle that opens under pressure if the collar gets snagged. Includes a bell and a ring for an ID tag. Adjustable from 20 to 30 cm. Available in four colours.",
+      "price_bdt": 350,
+      "stock_quantity": 85,
+      "specs": {
+        "Neck size": "20-30 cm (adjustable)",
+        "Width": "10 mm",
+        "Material": "Nylon, metal bell",
+        "Colours": "Yellow, Green, Black, Pink"
+      },
+      "tags": [
+        "collar",
+        "breakaway",
+        "bell",
+        "safety"
+      ],
+      "rating": 4.5,
+      "review_count": 152,
+      "featured": false,
+      "images": [
+        {
+          "url": "https://images.pexels.com/photos/10675854/pexels-photo-10675854.jpeg",
+          "alt": "Tabby cat with green eyes wearing a red collar",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/cat-wearing-a-collar-with-bell-10675854/",
+          "photographer": "HAYA JAUNI"
+        },
+        {
+          "url": "https://images.pexels.com/photos/34159836/pexels-photo-34159836.jpeg",
+          "alt": "British Shorthair cat wearing a bell collar",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/elegant-british-shorthair-cat-in-nature-34159836/",
+          "photographer": "Sreenath S"
+        },
+        {
+          "url": "https://images.pexels.com/photos/17755155/pexels-photo-17755155.jpeg",
+          "alt": "Fluffy tabby cat wearing a collar",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/tabby-cat-with-collar-17755155/",
+          "photographer": "Lesli Whitecotton"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "slug": "reflective-cat-harness-and-leash-set",
+      "sku": "PZ-CL-008",
+      "name": "Reflective Cat Harness & Leash Set",
+      "brand": "PetZone",
+      "category": "collars-harnesses",
+      "short_description": "Escape-resistant vest harness and 1.5 m leash with reflective trim.",
+      "description": "A soft mesh vest harness designed for cats who join you on safe, supervised outings. The reflective trim helps you spot your cat in low light. The set includes a 1.5 m leash. Measure your cat's chest before ordering and introduce the harness slowly indoors first.",
+      "price_bdt": 750,
+      "stock_quantity": 27,
+      "specs": {
+        "Sizes": "S (chest 28-36 cm), M (chest 34-44 cm)",
+        "Leash length": "1.5 m",
+        "Material": "Breathable mesh, reflective nylon"
+      },
+      "tags": [
+        "harness",
+        "leash",
+        "reflective",
+        "outdoor"
+      ],
+      "rating": 4.4,
+      "review_count": 44,
+      "featured": false,
+      "images": [
+        {
+          "url": "https://images.pexels.com/photos/15547225/pexels-photo-15547225.jpeg",
+          "alt": "Fluffy cat on a leash walking in a park",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/funny-fluffy-cat-15547225/",
+          "photographer": "duy dinh"
+        },
+        {
+          "url": "https://images.pexels.com/photos/15680393/pexels-photo-15680393.jpeg",
+          "alt": "White cat in a pink harness on a garden path",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/sitting-cat-with-flowers-on-head-15680393/",
+          "photographer": "Nguyễn Linh"
+        },
+        {
+          "url": "https://images.pexels.com/photos/31038699/pexels-photo-31038699.jpeg",
+          "alt": "Orange tabby cat on a leash exploring a garden",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/curious-orange-cat-exploring-lush-garden-31038699/",
+          "photographer": "Colin S."
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "slug": "hooded-cat-litter-box-large",
+      "sku": "PZ-LT-009",
+      "name": "Hooded Cat Litter Box (Large)",
+      "brand": "PetZone",
+      "category": "litter-boxes",
+      "short_description": "Covered litter box with a charcoal filter door and a scoop.",
+      "description": "A roomy covered litter box that keeps scatter and smell contained. The hinged flap door is easy for cats to push through, the top lifts off for cleaning and the carbon filter helps with odour. Comes with a matching scoop. Fits cats up to 7 kg.",
+      "price_bdt": 1850,
+      "compare_at_price_bdt": 2100,
+      "stock_quantity": 17,
+      "specs": {
+        "Size": "52 x 40 x 40 cm",
+        "Material": "Food-grade PP plastic",
+        "Includes": "Scoop, charcoal filter",
+        "Max cat weight": "7 kg"
+      },
+      "tags": [
+        "litter box",
+        "hooded",
+        "odour control"
+      ],
+      "rating": 4.6,
+      "review_count": 71,
+      "featured": true,
+      "images": [
+        {
+          "url": "https://images.pexels.com/photos/13705497/pexels-photo-13705497.jpeg",
+          "alt": "Cat stepping out of a litter box beside a plant",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/white-and-orange-cat-walking-out-of-a-litter-box-13705497/",
+          "photographer": "Nadiye Odabaşı"
+        },
+        {
+          "url": "https://images.pexels.com/photos/10672058/pexels-photo-10672058.jpeg",
+          "alt": "Two cats in a living room next to a litter box",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/cats-in-living-room-10672058/",
+          "photographer": "Nicholas Fu"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "slug": "clumping-bentonite-cat-litter-lavender-10l",
+      "sku": "PZ-LT-010",
+      "name": "Clumping Bentonite Cat Litter, Lavender 10L",
+      "brand": "PetZone",
+      "category": "litter-boxes",
+      "short_description": "Fast-clumping, low-dust litter with a light lavender scent.",
+      "description": "Natural bentonite clay litter that forms firm clumps in seconds so scooping is quick and clean. Low dust and lightly scented with lavender. Around 10 litres, enough for about a month in a single-cat home.",
+      "price_bdt": 950,
+      "stock_quantity": 52,
+      "specs": {
+        "Volume": "10 L (about 8 kg)",
+        "Type": "Clumping bentonite",
+        "Scent": "Lavender",
+        "Dust level": "Low"
+      },
+      "tags": [
+        "litter",
+        "clumping",
+        "lavender",
+        "low dust"
+      ],
+      "rating": 4.5,
+      "review_count": 189,
+      "featured": false,
+      "images": [
+        {
+          "url": "https://images.pexels.com/photos/10672058/pexels-photo-10672058.jpeg",
+          "alt": "Two cats in a living room next to a litter box",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/cats-in-living-room-10672058/",
+          "photographer": "Nicholas Fu"
+        },
+        {
+          "url": "https://images.pexels.com/photos/13705497/pexels-photo-13705497.jpeg",
+          "alt": "Cat stepping out of a litter box beside a plant",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/white-and-orange-cat-walking-out-of-a-litter-box-13705497/",
+          "photographer": "Nadiye Odabaşı"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "slug": "drontal-cat-deworming-tablet",
+      "sku": "PZ-MD-011",
+      "name": "Drontal Cat Deworming Tablet",
+      "brand": "Drontal",
+      "category": "health-medicine",
+      "short_description": "Single-dose broad-spectrum dewormer for cats.",
+      "description": "A single tablet that treats roundworms, hookworms and tapeworms in cats. Dose according to your cat's weight and the pack leaflet. Not for kittens under 6 weeks old or cats under 0.5 kg. If your cat is pregnant, nursing or unwell, speak to a vet first. Keep out of reach of children.",
+      "price_bdt": 150,
+      "compare_at_price_bdt": 200,
+      "stock_quantity": 120,
+      "specs": {
+        "Pack": "1 tablet",
+        "Treats": "Roundworm, hookworm, tapeworm",
+        "Minimum age": "6 weeks",
+        "Dosage": "1 tablet per 4 kg body weight",
+        "Prescription": "Not required, vet advice recommended"
+      },
+      "tags": [
+        "deworming",
+        "tablet",
+        "vet-recommended"
+      ],
+      "rating": 4.7,
+      "review_count": 143,
+      "featured": false,
+      "images": [
+        {
+          "url": "https://images.pexels.com/photos/6816857/pexels-photo-6816857.jpeg",
+          "alt": "Tortoiseshell cat at a veterinary clinic",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/little-cat-getting-a-vaccine-6816857/",
+          "photographer": "Gustavo Fring"
+        },
+        {
+          "url": "https://images.pexels.com/photos/6816861/pexels-photo-6816861.jpeg",
+          "alt": "Veterinarian examining a white cat's eye",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/a-person-examining-cat-s-eye-6816861/",
+          "photographer": "Gustavo Fring"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "slug": "frontguard-flea-and-tick-spot-on-for-cats",
+      "sku": "PZ-MD-012",
+      "name": "Frontguard Flea & Tick Spot-On for Cats",
+      "brand": "Frontguard",
+      "category": "health-medicine",
+      "short_description": "Monthly spot-on treatment against fleas and ticks.",
+      "description": "A monthly spot-on that kills fleas and ticks and helps prevent re-infestation. Part the fur at the base of the neck and apply the liquid to the skin, not the fur. Use only on cats. Do not use on kittens under 8 weeks. Wash your hands after application.",
+      "price_bdt": 365,
+      "stock_quantity": 6,
+      "specs": {
+        "Pack": "1 pipette",
+        "Protection": "Up to 4 weeks",
+        "Minimum age": "8 weeks",
+        "Use on": "Cats only"
+      },
+      "tags": [
+        "flea",
+        "tick",
+        "spot-on",
+        "vet-recommended"
+      ],
+      "rating": 4.3,
+      "review_count": 58,
+      "featured": false,
+      "images": [
+        {
+          "url": "https://images.pexels.com/photos/7516109/pexels-photo-7516109.jpeg",
+          "alt": "Calm cat being combed on a couch",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/silver-tabby-cat-on-gray-carpet-7516109/",
+          "photographer": "RDNE Stock project"
+        },
+        {
+          "url": "https://images.pexels.com/photos/6816857/pexels-photo-6816857.jpeg",
+          "alt": "Tortoiseshell cat at a veterinary clinic",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/little-cat-getting-a-vaccine-6816857/",
+          "photographer": "Gustavo Fring"
+        }
+      ]
+    },
+    {
+      "id": "P013",
+      "slug": "himalaya-erina-ep-pet-shampoo-200ml",
+      "sku": "PZ-MD-013",
+      "name": "Himalaya Erina-EP Pet Shampoo 200ml",
+      "brand": "Himalaya",
+      "category": "health-medicine",
+      "short_description": "Herbal coat-cleaning shampoo that helps keep skin clear of parasites.",
+      "description": "A herbal shampoo made for cats and dogs that cleans and conditions the coat, leaving a soft shine and a light fragrance. Wet the coat, lather gently while avoiding eyes and ears, and rinse well. Use once every two weeks at most.",
+      "price_bdt": 420,
+      "stock_quantity": 0,
+      "specs": {
+        "Volume": "200 ml",
+        "Suitable for": "Cats and dogs",
+        "Type": "Herbal shampoo",
+        "Use": "Every 2 weeks at most"
+      },
+      "tags": [
+        "shampoo",
+        "grooming",
+        "herbal"
+      ],
+      "rating": 4.2,
+      "review_count": 29,
+      "featured": false,
+      "images": [
+        {
+          "url": "https://images.pexels.com/photos/7224655/pexels-photo-7224655.jpeg",
+          "alt": "Gray cat being washed with a shower sprayer",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/close-up-shot-of-a-person-bathing-a-gray-cat-7224655/",
+          "photographer": "Karin Chantanaprayura"
+        },
+        {
+          "url": "https://images.pexels.com/photos/32094616/pexels-photo-32094616.jpeg",
+          "alt": "Relaxed cat being brushed with a soft brush",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/cozy-cat-grooming-by-the-fireplace-32094616/",
+          "photographer": "Ivanna Lebediuk"
+        },
+        {
+          "url": "https://images.pexels.com/photos/7516109/pexels-photo-7516109.jpeg",
+          "alt": "Calm cat being combed on a couch",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/silver-tabby-cat-on-gray-carpet-7516109/",
+          "photographer": "RDNE Stock project"
+        }
+      ]
+    },
+    {
+      "id": "P014",
+      "slug": "sisal-cat-scratching-post-60cm",
+      "sku": "PZ-TY-014",
+      "name": "Sisal Cat Scratching Post 60cm",
+      "brand": "PetZone",
+      "category": "toys-scratchers",
+      "short_description": "Sturdy sisal-wrapped post with a weighted base.",
+      "description": "A 60 cm sisal rope post on a heavy, non-wobble base that gives cats a satisfying place to stretch and scratch, saving your sofa. A dangling toy on top keeps play interesting. Assembly takes two minutes.",
+      "price_bdt": 1150,
+      "stock_quantity": 24,
+      "specs": {
+        "Height": "60 cm",
+        "Base": "35 x 35 cm",
+        "Material": "Natural sisal rope, MDF base"
+      },
+      "tags": [
+        "scratcher",
+        "sisal",
+        "post"
+      ],
+      "rating": 4.7,
+      "review_count": 92,
+      "featured": true,
+      "images": [
+        {
+          "url": "https://images.pexels.com/photos/18237393/pexels-photo-18237393.jpeg",
+          "alt": "Fluffy cat playing on an indoor scratching post",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/cat-standing-in-scratching-post-18237393/",
+          "photographer": "Alfredo Marco Pradil"
+        },
+        {
+          "url": "https://images.pexels.com/photos/4790610/pexels-photo-4790610.jpeg",
+          "alt": "Fluffy cat dozing on a cat tower",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/cute-cat-sleeping-on-scratching-post-at-home-4790610/",
+          "photographer": "Anete Lusina"
+        },
+        {
+          "url": "https://images.pexels.com/photos/14011159/pexels-photo-14011159.jpeg",
+          "alt": "Two cats playing on an indoor cat tree",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/cats-on-a-cat-tree-14011159/",
+          "photographer": "Jasmine Pang"
+        }
+      ]
+    },
+    {
+      "id": "P015",
+      "slug": "cardboard-scratcher-lounge",
+      "sku": "PZ-TY-015",
+      "name": "Cardboard Scratcher Lounge",
+      "brand": "PetZone",
+      "category": "toys-scratchers",
+      "short_description": "Reversible corrugated scratcher that doubles as a lounge.",
+      "description": "A reversible corrugated-cardboard lounge that doubles as a scratcher and a resting spot. Flip it over when one side is worn. Sprinkle a little catnip on top to attract your cat. Refill pads are sold separately.",
+      "price_bdt": 550,
+      "stock_quantity": 48,
+      "specs": {
+        "Size": "45 x 20 x 12 cm",
+        "Material": "Recycled corrugated cardboard",
+        "Reversible": "Yes"
+      },
+      "tags": [
+        "scratcher",
+        "cardboard",
+        "lounge"
+      ],
+      "rating": 4.5,
+      "review_count": 76,
+      "featured": false,
+      "images": [
+        {
+          "url": "https://images.pexels.com/photos/9823020/pexels-photo-9823020.jpeg",
+          "alt": "Ginger cat peeking out of a cardboard box",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/an-orange-cat-in-cardboard-box-peeping-from-a-hole-9823020/",
+          "photographer": "Nastya"
+        },
+        {
+          "url": "https://images.pexels.com/photos/7725637/pexels-photo-7725637.jpeg",
+          "alt": "Orange tabby kitten playing in a cardboard box",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/an-orange-tabby-cat-lying-on-a-cardboard-box-7725637/",
+          "photographer": "Arina Krasnikova"
+        },
+        {
+          "url": "https://images.pexels.com/photos/1674724/pexels-photo-1674724.jpeg",
+          "alt": "Black and white cat scratching a wooden stool",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/close-up-photo-of-cat-scratching-the-stool-1674724/",
+          "photographer": "Craig Adderley"
+        }
+      ]
+    },
+    {
+      "id": "P016",
+      "slug": "feather-wand-and-catnip-mouse-set",
+      "sku": "PZ-TY-016",
+      "name": "Feather Wand & Catnip Mouse Set",
+      "brand": "PetZone",
+      "category": "toys-scratchers",
+      "short_description": "Interactive wand plus three catnip-filled mice.",
+      "description": "An extendable wand with a feather and bell tip for interactive play, plus three plush mice filled with catnip. Regular play helps your cat stay fit and bonded with you. Store the wand away after play so your cat does not chew the string.",
+      "price_bdt": 280,
+      "stock_quantity": 63,
+      "specs": {
+        "Wand length": "40-90 cm (extendable)",
+        "Includes": "1 wand, 3 catnip mice",
+        "Material": "Feathers, plush, plastic"
+      },
+      "tags": [
+        "toy",
+        "wand",
+        "catnip",
+        "interactive"
+      ],
+      "rating": 4.8,
+      "review_count": 134,
+      "featured": true,
+      "images": [
+        {
+          "url": "https://images.pexels.com/photos/38151510/pexels-photo-38151510.jpeg",
+          "alt": "Gray cat playing with a feather toy",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/gray-cat-playing-with-feather-toy-indoors-38151510/",
+          "photographer": "Daniil Kondrashin"
+        },
+        {
+          "url": "https://images.pexels.com/photos/7725960/pexels-photo-7725960.jpeg",
+          "alt": "Black and white cat playing with a feather toy",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/tuxedo-cat-on-wooden-floor-7725960/",
+          "photographer": "Arina Krasnikova"
+        },
+        {
+          "url": "https://images.pexels.com/photos/10914514/pexels-photo-10914514.jpeg",
+          "alt": "Ragdoll kitten playing with a colourful feather toy",
+          "source": "pexels",
+          "page": "https://www.pexels.com/photo/photograph-of-a-ragdoll-kitten-playing-with-a-toy-10914514/",
+          "photographer": "David Yu"
+        }
+      ]
+    }
+  ]
+}

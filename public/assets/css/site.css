@@ -1,0 +1,43 @@
+/* PetZone custom bits. Tailwind handles the rest. */
+html { scroll-behavior: smooth; }
+body { font-feature-settings: "ss01"; }
+details > summary::-webkit-details-marker { display: none; }
+
+/* ---- Animated logo ------------------------------------------------------------------------ */
+.pz-logo { overflow: visible; }
+.pz-logo .pz-ear-l { transform-box: fill-box; transform-origin: 80% 100%; animation: pz-twitch-l 5s ease-in-out infinite; }
+.pz-logo .pz-ear-r { transform-box: fill-box; transform-origin: 20% 100%; animation: pz-twitch-r 5s ease-in-out infinite 1.3s; }
+.pz-logo .pz-eye { transform-box: fill-box; transform-origin: center; animation: pz-blink 4.5s infinite; }
+.pz-logo .pz-tail { transform-box: fill-box; transform-origin: 0% 100%; animation: pz-tail 6s ease-in-out infinite; }
+.pz-logo .pz-pin { transform-box: fill-box; transform-origin: 50% 100%; }
+a:hover > .pz-logo, .pz-hero-logo:hover { animation: pz-bounce 0.7s ease; }
+a:hover > .pz-logo .pz-tail, .pz-hero-logo:hover .pz-tail { animation: pz-flick 0.5s ease-in-out 2; }
+
+@keyframes pz-twitch-l { 0%, 86%, 100% { transform: rotate(0); } 90% { transform: rotate(-14deg); } 94% { transform: rotate(4deg); } }
+@keyframes pz-twitch-r { 0%, 80%, 100% { transform: rotate(0); } 84% { transform: rotate(14deg); } 88% { transform: rotate(-4deg); } }
+@keyframes pz-blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.1); } }
+@keyframes pz-tail { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(8deg); } }
+@keyframes pz-flick { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(22deg); } }
+@keyframes pz-bounce { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-8px) rotate(-3deg); } 70% { transform: translateY(0) rotate(2deg); } }
+
+/* ---- Home hero decoration ----------------------------------------------------------------- */
+.pz-dots { background-image: radial-gradient(#1a1a1a 1.4px, transparent 1.4px); background-size: 22px 22px; }
+.pz-blob { animation: pz-morph 12s ease-in-out infinite; }
+@keyframes pz-morph {
+  0%, 100% { border-radius: 40% 60% 55% 45% / 50% 45% 55% 50%; transform: rotate(0); }
+  50% { border-radius: 55% 45% 40% 60% / 45% 55% 45% 55%; transform: rotate(6deg); }
+}
+.pz-float { animation: pz-float 4s ease-in-out infinite; }
+.pz-float-2 { animation-delay: -2s; }
+@keyframes pz-float { 0%, 100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-8px) rotate(2deg); } }
+.pz-marquee { animation: pz-marquee 28s linear infinite; }
+@keyframes pz-marquee { to { transform: translateX(-50%); } }
+
+/* ---- Toast -------------------------------------------------------------------------------- */
+[data-toast].is-visible { opacity: 1; transform: translateY(0); }
+
+/* ---- Respect reduced motion --------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .pz-logo *, .pz-hero-logo, .pz-blob, .pz-float, .pz-marquee { animation: none !important; }
+}

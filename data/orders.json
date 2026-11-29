@@ -1,0 +1,917 @@
+{
+  "currency": "BDT",
+  "orders": [
+    {
+      "id": "ORD-1001",
+      "customer_id": "C001",
+      "customer_name": "Nusrat Jahan",
+      "placed_at": "2026-05-04T14:57:00+06:00",
+      "status": "delivered",
+      "items": [
+        {
+          "product_id": "P001",
+          "name": "Royal Canin Indoor Adult Dry Cat Food 2kg",
+          "quantity": 1,
+          "unit_price_bdt": 2650,
+          "line_total_bdt": 2650
+        },
+        {
+          "product_id": "P004",
+          "name": "Royal Canin Instinctive Gravy Wet Pouch 85g",
+          "quantity": 6,
+          "unit_price_bdt": 175,
+          "line_total_bdt": 1050
+        }
+      ],
+      "subtotal_bdt": 3700,
+      "coupon_code": null,
+      "discount_bdt": 0,
+      "shipping_fee_bdt": 0,
+      "total_bdt": 3700,
+      "currency": "BDT",
+      "payment_method": "bKash",
+      "payment_id": "PAY-5001",
+      "shipment_id": "SHP-8001",
+      "delivery_address": "House 12, Road 5, Dhanmondi, Dhaka 1205",
+      "note": null
+    },
+    {
+      "id": "ORD-1002",
+      "customer_id": "C002",
+      "customer_name": "Tanvir Ahmed",
+      "placed_at": "2026-05-09T11:26:00+06:00",
+      "status": "delivered",
+      "items": [
+        {
+          "product_id": "P009",
+          "name": "Hooded Cat Litter Box (Large)",
+          "quantity": 1,
+          "unit_price_bdt": 1850,
+          "line_total_bdt": 1850
+        },
+        {
+          "product_id": "P010",
+          "name": "Clumping Bentonite Cat Litter, Lavender 10L",
+          "quantity": 2,
+          "unit_price_bdt": 950,
+          "line_total_bdt": 1900
+        }
+      ],
+      "subtotal_bdt": 3750,
+      "coupon_code": "MEOW10",
+      "discount_bdt": 300,
+      "shipping_fee_bdt": 0,
+      "total_bdt": 3450,
+      "currency": "BDT",
+      "payment_method": "Card",
+      "payment_id": "PAY-5002",
+      "shipment_id": "SHP-8002",
+      "delivery_address": "Flat 6B, Road 90, Gulshan 2, Dhaka 1212",
+      "note": null
+    },
+    {
+      "id": "ORD-1003",
+      "customer_id": "C003",
+      "customer_name": "Sadia Rahman",
+      "placed_at": "2026-05-17T17:32:00+06:00",
+      "status": "delivered",
+      "items": [
+        {
+          "product_id": "P016",
+          "name": "Feather Wand & Catnip Mouse Set",
+          "quantity": 1,
+          "unit_price_bdt": 280,
+          "line_total_bdt": 280
+        },
+        {
+          "product_id": "P007",
+          "name": "Breakaway Safety Cat Collar with Bell",
+          "quantity": 1,
+          "unit_price_bdt": 350,
+          "line_total_bdt": 350
+        },
+        {
+          "product_id": "P015",
+          "name": "Cardboard Scratcher Lounge",
+          "quantity": 1,
+          "unit_price_bdt": 550,
+          "line_total_bdt": 550
+        }
+      ],
+      "subtotal_bdt": 1180,
+      "coupon_code": "PURR100",
+      "discount_bdt": 100,
+      "shipping_fee_bdt": 70,
+      "total_bdt": 1150,
+      "currency": "BDT",
+      "payment_method": "Nagad",
+      "payment_id": "PAY-5003",
+      "shipment_id": "SHP-8003",
+      "delivery_address": "House 44, Block C, Section 10, Mirpur, Dhaka 1216",
+      "note": null
+    },
+    {
+      "id": "ORD-1004",
+      "customer_id": "C004",
+      "customer_name": "Rafiq Hasan",
+      "placed_at": "2026-05-26T13:42:00+06:00",
+      "status": "delivered",
+      "items": [
+        {
+          "product_id": "P011",
+          "name": "Drontal Cat Deworming Tablet",
+          "quantity": 2,
+          "unit_price_bdt": 150,
+          "line_total_bdt": 300
+        },
+        {
+          "product_id": "P012",
+          "name": "Frontguard Flea & Tick Spot-On for Cats",
+          "quantity": 1,
+          "unit_price_bdt": 365,
+          "line_total_bdt": 365
+        },
+        {
+          "product_id": "P003",
+          "name": "Me-O Adult Mackerel Dry Cat Food 1.1kg",
+          "quantity": 2,
+          "unit_price_bdt": 800,
+          "line_total_bdt": 1600
+        }
+      ],
+      "subtotal_bdt": 2265,
+      "coupon_code": null,
+      "discount_bdt": 0,
+      "shipping_fee_bdt": 130,
+      "total_bdt": 2395,
+      "currency": "BDT",
+      "payment_method": "COD",
+      "payment_id": "PAY-5004",
+      "shipment_id": "SHP-8004",
+      "delivery_address": "Flat 3A, Agrabad Commercial Area, Chattogram 4100",
+      "note": null
+    },
+    {
+      "id": "ORD-1005",
+      "customer_id": "C005",
+      "customer_name": "Maliha Chowdhury",
+      "placed_at": "2026-06-03T11:47:00+06:00",
+      "status": "delivered",
+      "items": [
+        {
+          "product_id": "P014",
+          "name": "Sisal Cat Scratching Post 60cm",
+          "quantity": 1,
+          "unit_price_bdt": 1150,
+          "line_total_bdt": 1150
+        },
+        {
+          "product_id": "P005",
+          "name": "Cozy Donut Plush Cat Bed (Medium)",
+          "quantity": 1,
+          "unit_price_bdt": 1450,
+          "line_total_bdt": 1450
+        },
+        {
+          "product_id": "P016",
+          "name": "Feather Wand & Catnip Mouse Set",
+          "quantity": 2,
+          "unit_price_bdt": 280,
+          "line_total_bdt": 560
+        }
+      ],
+      "subtotal_bdt": 3160,
+      "coupon_code": null,
+      "discount_bdt": 0,
+      "shipping_fee_bdt": 0,
+      "total_bdt": 3160,
+      "currency": "BDT",
+      "payment_method": "bKash",
+      "payment_id": "PAY-5005",
+      "shipment_id": "SHP-8005",
+      "delivery_address": "House 21, Road 7, Sector 4, Uttara, Dhaka 1230",
+      "note": null
+    },
+    {
+      "id": "ORD-1006",
+      "customer_id": "C006",
+      "customer_name": "Imran Hossain",
+      "placed_at": "2026-06-12T19:09:00+06:00",
+      "status": "delivered",
+      "items": [
+        {
+          "product_id": "P003",
+          "name": "Me-O Adult Mackerel Dry Cat Food 1.1kg",
+          "quantity": 2,
+          "unit_price_bdt": 800,
+          "line_total_bdt": 1600
+        },
+        {
+          "product_id": "P010",
+          "name": "Clumping Bentonite Cat Litter, Lavender 10L",
+          "quantity": 1,
+          "unit_price_bdt": 950,
+          "line_total_bdt": 950
+        }
+      ],
+      "subtotal_bdt": 2550,
+      "coupon_code": null,
+      "discount_bdt": 0,
+      "shipping_fee_bdt": 130,
+      "total_bdt": 2680,
+      "currency": "BDT",
+      "payment_method": "Card",
+      "payment_id": "PAY-5006",
+      "shipment_id": "SHP-8006",
+      "delivery_address": "Holding 18, Zindabazar, Sylhet 3100",
+      "note": null
+    },
+    {
+      "id": "ORD-1007",
+      "customer_id": "C007",
+      "customer_name": "Farzana Akter",
+      "placed_at": "2026-06-20T17:32:00+06:00",
+      "status": "delivered",
+      "items": [
+        {
+          "product_id": "P004",
+          "name": "Royal Canin Instinctive Gravy Wet Pouch 85g",
+          "quantity": 12,
+          "unit_price_bdt": 175,
+          "line_total_bdt": 2100
+        },
+        {
+          "product_id": "P011",
+          "name": "Drontal Cat Deworming Tablet",
+          "quantity": 1,
+          "unit_price_bdt": 150,
+          "line_total_bdt": 150
+        }
+      ],
+      "subtotal_bdt": 2250,
+      "coupon_code": null,
+      "discount_bdt": 0,
+      "shipping_fee_bdt": 70,
+      "total_bdt": 2320,
+      "currency": "BDT",
+      "payment_method": "bKash",
+      "payment_id": "PAY-5007",
+      "shipment_id": "SHP-8007",
+      "delivery_address": "House 9, Road 2, Block B, Mohammadpur, Dhaka 1207",
+      "note": null
+    },
+    {
+      "id": "ORD-1008",
+      "customer_id": "C008",
+      "customer_name": "Arif Mahmud",
+      "placed_at": "2026-07-02T09:23:00+06:00",
+      "status": "delivered",
+      "items": [
+        {
+          "product_id": "P008",
+          "name": "Reflective Cat Harness & Leash Set",
+          "quantity": 1,
+          "unit_price_bdt": 750,
+          "line_total_bdt": 750
+        },
+        {
+          "product_id": "P007",
+          "name": "Breakaway Safety Cat Collar with Bell",
+          "quantity": 1,
+          "unit_price_bdt": 350,
+          "line_total_bdt": 350
+        }
+      ],
+      "subtotal_bdt": 1100,
+      "coupon_code": "PURR100",
+      "discount_bdt": 100,
+      "shipping_fee_bdt": 130,
+      "total_bdt": 1130,
+      "currency": "BDT",
+      "payment_method": "COD",
+      "payment_id": "PAY-5008",
+      "shipment_id": "SHP-8008",
+      "delivery_address": "House 77, Sonadanga R/A, Khulna 9100",
+      "note": null
+    },
+    {
+      "id": "ORD-1009",
+      "customer_id": "C009",
+      "customer_name": "Tasnim Karim",
+      "placed_at": "2026-07-08T13:18:00+06:00",
+      "status": "delivered",
+      "items": [
+        {
+          "product_id": "P001",
+          "name": "Royal Canin Indoor Adult Dry Cat Food 2kg",
+          "quantity": 2,
+          "unit_price_bdt": 2650,
+          "line_total_bdt": 5300
+        },
+        {
+          "product_id": "P010",
+          "name": "Clumping Bentonite Cat Litter, Lavender 10L",
+          "quantity": 2,
+          "unit_price_bdt": 950,
+          "line_total_bdt": 1900
+        },
+        {
+          "product_id": "P013",
+          "name": "Himalaya Erina-EP Pet Shampoo 200ml",
+          "quantity": 1,
+          "unit_price_bdt": 420,
+          "line_total_bdt": 420
+        }
+      ],
+      "subtotal_bdt": 7620,
+      "coupon_code": "MEOW10",
+      "discount_bdt": 300,
+      "shipping_fee_bdt": 0,
+      "total_bdt": 7320,
+      "currency": "BDT",
+      "payment_method": "Nagad",
+      "payment_id": "PAY-5009",
+      "shipment_id": "SHP-8009",
+      "delivery_address": "Flat 8C, Road 11, Banani, Dhaka 1213",
+      "note": null
+    },
+    {
+      "id": "ORD-1010",
+      "customer_id": "C010",
+      "customer_name": "Shakib Rahman",
+      "placed_at": "2026-07-19T11:26:00+06:00",
+      "status": "delivered",
+      "items": [
+        {
+          "product_id": "P002",
+          "name": "Whiskas Adult Tuna Dry Cat Food 1.2kg",
+          "quantity": 3,
+          "unit_price_bdt": 850,
+          "line_total_bdt": 2550
+        }
+      ],
+      "subtotal_bdt": 2550,
+      "coupon_code": null,
+      "discount_bdt": 0,
+      "shipping_fee_bdt": 130,
+      "total_bdt": 2680,
+      "currency": "BDT",
+      "payment_method": "bKash",
+      "payment_id": "PAY-5010",
+      "shipment_id": "SHP-8010",
+      "delivery_address": "House 5, Boalia, Rajshahi 6100",
+      "note": null
+    },
+    {
+      "id": "ORD-1011",
+      "customer_id": "C011",
+      "customer_name": "Nabila Islam",
+      "placed_at": "2026-07-27T14:45:00+06:00",
+      "status": "delivered",
+      "items": [
+        {
+          "product_id": "P014",
+          "name": "Sisal Cat Scratching Post 60cm",
+          "quantity": 1,
+          "unit_price_bdt": 1150,
+          "line_total_bdt": 1150
+        },
+        {
+          "product_id": "P008",
+          "name": "Reflective Cat Harness & Leash Set",
+          "quantity": 1,
+          "unit_price_bdt": 750,
+          "line_total_bdt": 750
+        },
+        {
+          "product_id": "P016",
+          "name": "Feather Wand & Catnip Mouse Set",
+          "quantity": 1,
+          "unit_price_bdt": 280,
+          "line_total_bdt": 280
+        }
+      ],
+      "subtotal_bdt": 2180,
+      "coupon_code": null,
+      "discount_bdt": 0,
+      "shipping_fee_bdt": 70,
+      "total_bdt": 2250,
+      "currency": "BDT",
+      "payment_method": "Card",
+      "payment_id": "PAY-5011",
+      "shipment_id": "SHP-8011",
+      "delivery_address": "House 14, Road 3, Block D, Bashundhara R/A, Dhaka 1229",
+      "note": null
+    },
+    {
+      "id": "ORD-1012",
+      "customer_id": "C012",
+      "customer_name": "Rubel Khan",
+      "placed_at": "2026-08-05T11:17:00+06:00",
+      "status": "delivered",
+      "items": [
+        {
+          "product_id": "P011",
+          "name": "Drontal Cat Deworming Tablet",
+          "quantity": 1,
+          "unit_price_bdt": 150,
+          "line_total_bdt": 150
+        },
+        {
+          "product_id": "P002",
+          "name": "Whiskas Adult Tuna Dry Cat Food 1.2kg",
+          "quantity": 1,
+          "unit_price_bdt": 850,
+          "line_total_bdt": 850
+        }
+      ],
+      "subtotal_bdt": 1000,
+      "coupon_code": "PURR100",
+      "discount_bdt": 100,
+      "shipping_fee_bdt": 130,
+      "total_bdt": 1030,
+      "currency": "BDT",
+      "payment_method": "COD",
+      "payment_id": "PAY-5012",
+      "shipment_id": "SHP-8012",
+      "delivery_address": "Holding 31, Station Road, Tongi, Gazipur 1710",
+      "note": null
+    },
+    {
+      "id": "ORD-1013",
+      "customer_id": "C001",
+      "customer_name": "Nusrat Jahan",
+      "placed_at": "2026-08-14T15:54:00+06:00",
+      "status": "delivered",
+      "items": [
+        {
+          "product_id": "P004",
+          "name": "Royal Canin Instinctive Gravy Wet Pouch 85g",
+          "quantity": 6,
+          "unit_price_bdt": 175,
+          "line_total_bdt": 1050
+        },
+        {
+          "product_id": "P013",
+          "name": "Himalaya Erina-EP Pet Shampoo 200ml",
+          "quantity": 1,
+          "unit_price_bdt": 420,
+          "line_total_bdt": 420
+        }
+      ],
+      "subtotal_bdt": 1470,
+      "coupon_code": null,
+      "discount_bdt": 0,
+      "shipping_fee_bdt": 70,
+      "total_bdt": 1540,
+      "currency": "BDT",
+      "payment_method": "bKash",
+      "payment_id": "PAY-5013",
+      "shipment_id": "SHP-8013",
+      "delivery_address": "House 12, Road 5, Dhanmondi, Dhaka 1205",
+      "note": null
+    },
+    {
+      "id": "ORD-1014",
+      "customer_id": "C002",
+      "customer_name": "Tanvir Ahmed",
+      "placed_at": "2026-08-23T16:49:00+06:00",
+      "status": "delivered",
+      "items": [
+        {
+          "product_id": "P005",
+          "name": "Cozy Donut Plush Cat Bed (Medium)",
+          "quantity": 1,
+          "unit_price_bdt": 1450,
+          "line_total_bdt": 1450
+        },
+        {
+          "product_id": "P006",
+          "name": "Window Perch Cat Hammock",
+          "quantity": 1,
+          "unit_price_bdt": 1250,
+          "line_total_bdt": 1250
+        }
+      ],
+      "subtotal_bdt": 2700,
+      "coupon_code": "PURR100",
+      "discount_bdt": 100,
+      "shipping_fee_bdt": 70,
+      "total_bdt": 2670,
+      "currency": "BDT",
+      "payment_method": "Card",
+      "payment_id": "PAY-5014",
+      "shipment_id": "SHP-8014",
+      "delivery_address": "Flat 6B, Road 90, Gulshan 2, Dhaka 1212",
+      "note": null
+    },
+    {
+      "id": "ORD-1015",
+      "customer_id": "C005",
+      "customer_name": "Maliha Chowdhury",
+      "placed_at": "2026-09-02T12:53:00+06:00",
+      "status": "delivered",
+      "items": [
+        {
+          "product_id": "P006",
+          "name": "Window Perch Cat Hammock",
+          "quantity": 1,
+          "unit_price_bdt": 1250,
+          "line_total_bdt": 1250
+        },
+        {
+          "product_id": "P016",
+          "name": "Feather Wand & Catnip Mouse Set",
+          "quantity": 1,
+          "unit_price_bdt": 280,
+          "line_total_bdt": 280
+        }
+      ],
+      "subtotal_bdt": 1530,
+      "coupon_code": null,
+      "discount_bdt": 0,
+      "shipping_fee_bdt": 70,
+      "total_bdt": 1600,
+      "currency": "BDT",
+      "payment_method": "bKash",
+      "payment_id": "PAY-5015",
+      "shipment_id": "SHP-8015",
+      "delivery_address": "House 21, Road 7, Sector 4, Uttara, Dhaka 1230",
+      "note": null
+    },
+    {
+      "id": "ORD-1016",
+      "customer_id": "C009",
+      "customer_name": "Tasnim Karim",
+      "placed_at": "2026-09-10T14:41:00+06:00",
+      "status": "delivered",
+      "items": [
+        {
+          "product_id": "P004",
+          "name": "Royal Canin Instinctive Gravy Wet Pouch 85g",
+          "quantity": 12,
+          "unit_price_bdt": 175,
+          "line_total_bdt": 2100
+        },
+        {
+          "product_id": "P012",
+          "name": "Frontguard Flea & Tick Spot-On for Cats",
+          "quantity": 2,
+          "unit_price_bdt": 365,
+          "line_total_bdt": 730
+        },
+        {
+          "product_id": "P011",
+          "name": "Drontal Cat Deworming Tablet",
+          "quantity": 3,
+          "unit_price_bdt": 150,
+          "line_total_bdt": 450
+        }
+      ],
+      "subtotal_bdt": 3280,
+      "coupon_code": null,
+      "discount_bdt": 0,
+      "shipping_fee_bdt": 0,
+      "total_bdt": 3280,
+      "currency": "BDT",
+      "payment_method": "Nagad",
+      "payment_id": "PAY-5016",
+      "shipment_id": "SHP-8016",
+      "delivery_address": "Flat 8C, Road 11, Banani, Dhaka 1213",
+      "note": null
+    },
+    {
+      "id": "ORD-1017",
+      "customer_id": "C006",
+      "customer_name": "Imran Hossain",
+      "placed_at": "2026-09-21T13:07:00+06:00",
+      "status": "returned",
+      "items": [
+        {
+          "product_id": "P001",
+          "name": "Royal Canin Indoor Adult Dry Cat Food 2kg",
+          "quantity": 1,
+          "unit_price_bdt": 2650,
+          "line_total_bdt": 2650
+        },
+        {
+          "product_id": "P010",
+          "name": "Clumping Bentonite Cat Litter, Lavender 10L",
+          "quantity": 1,
+          "unit_price_bdt": 950,
+          "line_total_bdt": 950
+        }
+      ],
+      "subtotal_bdt": 3600,
+      "coupon_code": null,
+      "discount_bdt": 0,
+      "shipping_fee_bdt": 0,
+      "total_bdt": 3600,
+      "currency": "BDT",
+      "payment_method": "Card",
+      "payment_id": "PAY-5017",
+      "shipment_id": "SHP-8017",
+      "delivery_address": "Holding 18, Zindabazar, Sylhet 3100",
+      "note": "Kibble bag arrived torn in transit."
+    },
+    {
+      "id": "ORD-1018",
+      "customer_id": "C003",
+      "customer_name": "Sadia Rahman",
+      "placed_at": "2026-10-01T09:11:00+06:00",
+      "status": "cancelled",
+      "items": [
+        {
+          "product_id": "P015",
+          "name": "Cardboard Scratcher Lounge",
+          "quantity": 2,
+          "unit_price_bdt": 550,
+          "line_total_bdt": 1100
+        }
+      ],
+      "subtotal_bdt": 1100,
+      "coupon_code": null,
+      "discount_bdt": 0,
+      "shipping_fee_bdt": 70,
+      "total_bdt": 1170,
+      "currency": "BDT",
+      "payment_method": "Nagad",
+      "payment_id": "PAY-5018",
+      "shipment_id": null,
+      "delivery_address": "House 44, Block C, Section 10, Mirpur, Dhaka 1216",
+      "note": "Customer changed their mind before dispatch."
+    },
+    {
+      "id": "ORD-1019",
+      "customer_id": "C008",
+      "customer_name": "Arif Mahmud",
+      "placed_at": "2026-10-12T18:31:00+06:00",
+      "status": "cancelled",
+      "items": [
+        {
+          "product_id": "P007",
+          "name": "Breakaway Safety Cat Collar with Bell",
+          "quantity": 2,
+          "unit_price_bdt": 350,
+          "line_total_bdt": 700
+        },
+        {
+          "product_id": "P016",
+          "name": "Feather Wand & Catnip Mouse Set",
+          "quantity": 1,
+          "unit_price_bdt": 280,
+          "line_total_bdt": 280
+        }
+      ],
+      "subtotal_bdt": 980,
+      "coupon_code": null,
+      "discount_bdt": 0,
+      "shipping_fee_bdt": 130,
+      "total_bdt": 1110,
+      "currency": "BDT",
+      "payment_method": "COD",
+      "payment_id": "PAY-5019",
+      "shipment_id": null,
+      "delivery_address": "House 77, Sonadanga R/A, Khulna 9100",
+      "note": "Customer could not be reached to confirm the order."
+    },
+    {
+      "id": "ORD-1020",
+      "customer_id": "C011",
+      "customer_name": "Nabila Islam",
+      "placed_at": "2026-10-20T15:26:00+06:00",
+      "status": "delivered",
+      "items": [
+        {
+          "product_id": "P009",
+          "name": "Hooded Cat Litter Box (Large)",
+          "quantity": 1,
+          "unit_price_bdt": 1850,
+          "line_total_bdt": 1850
+        },
+        {
+          "product_id": "P010",
+          "name": "Clumping Bentonite Cat Litter, Lavender 10L",
+          "quantity": 1,
+          "unit_price_bdt": 950,
+          "line_total_bdt": 950
+        }
+      ],
+      "subtotal_bdt": 2800,
+      "coupon_code": null,
+      "discount_bdt": 0,
+      "shipping_fee_bdt": 70,
+      "total_bdt": 2870,
+      "currency": "BDT",
+      "payment_method": "Card",
+      "payment_id": "PAY-5020",
+      "shipment_id": "SHP-8020",
+      "delivery_address": "House 14, Road 3, Block D, Bashundhara R/A, Dhaka 1229",
+      "note": null
+    },
+    {
+      "id": "ORD-1021",
+      "customer_id": "C004",
+      "customer_name": "Rafiq Hasan",
+      "placed_at": "2026-11-02T14:28:00+06:00",
+      "status": "delivered",
+      "items": [
+        {
+          "product_id": "P004",
+          "name": "Royal Canin Instinctive Gravy Wet Pouch 85g",
+          "quantity": 6,
+          "unit_price_bdt": 175,
+          "line_total_bdt": 1050
+        },
+        {
+          "product_id": "P011",
+          "name": "Drontal Cat Deworming Tablet",
+          "quantity": 1,
+          "unit_price_bdt": 150,
+          "line_total_bdt": 150
+        }
+      ],
+      "subtotal_bdt": 1200,
+      "coupon_code": null,
+      "discount_bdt": 0,
+      "shipping_fee_bdt": 130,
+      "total_bdt": 1330,
+      "currency": "BDT",
+      "payment_method": "COD",
+      "payment_id": "PAY-5021",
+      "shipment_id": "SHP-8021",
+      "delivery_address": "Flat 3A, Agrabad Commercial Area, Chattogram 4100",
+      "note": null
+    },
+    {
+      "id": "ORD-1022",
+      "customer_id": "C007",
+      "customer_name": "Farzana Akter",
+      "placed_at": "2026-11-27T11:22:00+06:00",
+      "status": "shipped",
+      "items": [
+        {
+          "product_id": "P001",
+          "name": "Royal Canin Indoor Adult Dry Cat Food 2kg",
+          "quantity": 1,
+          "unit_price_bdt": 2650,
+          "line_total_bdt": 2650
+        },
+        {
+          "product_id": "P011",
+          "name": "Drontal Cat Deworming Tablet",
+          "quantity": 1,
+          "unit_price_bdt": 150,
+          "line_total_bdt": 150
+        }
+      ],
+      "subtotal_bdt": 2800,
+      "coupon_code": null,
+      "discount_bdt": 0,
+      "shipping_fee_bdt": 70,
+      "total_bdt": 2870,
+      "currency": "BDT",
+      "payment_method": "bKash",
+      "payment_id": "PAY-5022",
+      "shipment_id": "SHP-8022",
+      "delivery_address": "House 9, Road 2, Block B, Mohammadpur, Dhaka 1207",
+      "note": null
+    },
+    {
+      "id": "ORD-1023",
+      "customer_id": "C010",
+      "customer_name": "Shakib Rahman",
+      "placed_at": "2026-11-27T19:29:00+06:00",
+      "status": "shipped",
+      "items": [
+        {
+          "product_id": "P003",
+          "name": "Me-O Adult Mackerel Dry Cat Food 1.1kg",
+          "quantity": 1,
+          "unit_price_bdt": 800,
+          "line_total_bdt": 800
+        },
+        {
+          "product_id": "P007",
+          "name": "Breakaway Safety Cat Collar with Bell",
+          "quantity": 1,
+          "unit_price_bdt": 350,
+          "line_total_bdt": 350
+        }
+      ],
+      "subtotal_bdt": 1150,
+      "coupon_code": null,
+      "discount_bdt": 0,
+      "shipping_fee_bdt": 130,
+      "total_bdt": 1280,
+      "currency": "BDT",
+      "payment_method": "bKash",
+      "payment_id": "PAY-5023",
+      "shipment_id": "SHP-8023",
+      "delivery_address": "House 5, Boalia, Rajshahi 6100",
+      "note": null
+    },
+    {
+      "id": "ORD-1024",
+      "customer_id": "C009",
+      "customer_name": "Tasnim Karim",
+      "placed_at": "2026-11-28T14:11:00+06:00",
+      "status": "processing",
+      "items": [
+        {
+          "product_id": "P005",
+          "name": "Cozy Donut Plush Cat Bed (Medium)",
+          "quantity": 1,
+          "unit_price_bdt": 1450,
+          "line_total_bdt": 1450
+        },
+        {
+          "product_id": "P009",
+          "name": "Hooded Cat Litter Box (Large)",
+          "quantity": 1,
+          "unit_price_bdt": 1850,
+          "line_total_bdt": 1850
+        },
+        {
+          "product_id": "P004",
+          "name": "Royal Canin Instinctive Gravy Wet Pouch 85g",
+          "quantity": 6,
+          "unit_price_bdt": 175,
+          "line_total_bdt": 1050
+        }
+      ],
+      "subtotal_bdt": 4350,
+      "coupon_code": "MEOW10",
+      "discount_bdt": 300,
+      "shipping_fee_bdt": 0,
+      "total_bdt": 4050,
+      "currency": "BDT",
+      "payment_method": "Nagad",
+      "payment_id": "PAY-5024",
+      "shipment_id": "SHP-8024",
+      "delivery_address": "Flat 8C, Road 11, Banani, Dhaka 1213",
+      "note": null
+    },
+    {
+      "id": "ORD-1025",
+      "customer_id": "C012",
+      "customer_name": "Rubel Khan",
+      "placed_at": "2026-11-29T11:37:00+06:00",
+      "status": "processing",
+      "items": [
+        {
+          "product_id": "P012",
+          "name": "Frontguard Flea & Tick Spot-On for Cats",
+          "quantity": 1,
+          "unit_price_bdt": 365,
+          "line_total_bdt": 365
+        },
+        {
+          "product_id": "P011",
+          "name": "Drontal Cat Deworming Tablet",
+          "quantity": 1,
+          "unit_price_bdt": 150,
+          "line_total_bdt": 150
+        }
+      ],
+      "subtotal_bdt": 515,
+      "coupon_code": null,
+      "discount_bdt": 0,
+      "shipping_fee_bdt": 130,
+      "total_bdt": 645,
+      "currency": "BDT",
+      "payment_method": "COD",
+      "payment_id": "PAY-5025",
+      "shipment_id": "SHP-8025",
+      "delivery_address": "Holding 31, Station Road, Tongi, Gazipur 1710",
+      "note": null
+    },
+    {
+      "id": "ORD-1026",
+      "customer_id": "C002",
+      "customer_name": "Tanvir Ahmed",
+      "placed_at": "2026-11-29T13:54:00+06:00",
+      "status": "awaiting_payment",
+      "items": [
+        {
+          "product_id": "P014",
+          "name": "Sisal Cat Scratching Post 60cm",
+          "quantity": 1,
+          "unit_price_bdt": 1150,
+          "line_total_bdt": 1150
+        }
+      ],
+      "subtotal_bdt": 1150,
+      "coupon_code": null,
+      "discount_bdt": 0,
+      "shipping_fee_bdt": 70,
+      "total_bdt": 1220,
+      "currency": "BDT",
+      "payment_method": "Card",
+      "payment_id": "PAY-5026",
+      "shipment_id": null,
+      "delivery_address": "Flat 6B, Road 90, Gulshan 2, Dhaka 1212",
+      "note": null
+    }
+  ]
+}

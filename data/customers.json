@@ -1,0 +1,411 @@
+{
+  "note": "All customers are fictional mock data. order_ids, order_count and lifetime_spend_bdt are derived by scripts/seed-transactions.mjs.",
+  "customers": [
+    {
+      "id": "C001",
+      "name": "Nusrat Jahan",
+      "email": "nusrat.jahan@example.com",
+      "phone": "+8801700000001",
+      "city": "Dhaka",
+      "area": "Dhanmondi",
+      "address": "House 12, Road 5, Dhanmondi, Dhaka 1205",
+      "joined_at": "2024-03-14",
+      "loyalty_tier": "gold",
+      "preferred_payment": "bKash",
+      "favorite_categories": [
+        "food-treats",
+        "health-medicine"
+      ],
+      "pets": [
+        {
+          "name": "Mishti",
+          "species": "cat",
+          "breed": "Persian",
+          "age_years": 3,
+          "notes": "Sensitive stomach, eats wet food twice a day."
+        }
+      ],
+      "order_ids": [
+        "ORD-1001",
+        "ORD-1013"
+      ],
+      "order_count": 2,
+      "lifetime_spend_bdt": 5240
+    },
+    {
+      "id": "C002",
+      "name": "Tanvir Ahmed",
+      "email": "tanvir.ahmed@example.com",
+      "phone": "+8801700000002",
+      "city": "Dhaka",
+      "area": "Gulshan",
+      "address": "Flat 6B, Road 90, Gulshan 2, Dhaka 1212",
+      "joined_at": "2023-11-02",
+      "loyalty_tier": "platinum",
+      "preferred_payment": "Card",
+      "favorite_categories": [
+        "litter-boxes",
+        "beds-furniture",
+        "food-treats"
+      ],
+      "pets": [
+        {
+          "name": "Simba",
+          "species": "cat",
+          "breed": "Maine Coon mix",
+          "age_years": 5,
+          "notes": "Large cat, needs a roomy litter box."
+        },
+        {
+          "name": "Nala",
+          "species": "cat",
+          "breed": "British Shorthair",
+          "age_years": 2,
+          "notes": "Likes to sleep in raised beds."
+        }
+      ],
+      "order_ids": [
+        "ORD-1002",
+        "ORD-1014",
+        "ORD-1026"
+      ],
+      "order_count": 3,
+      "lifetime_spend_bdt": 6120
+    },
+    {
+      "id": "C003",
+      "name": "Sadia Rahman",
+      "email": "sadia.rahman@example.com",
+      "phone": "+8801700000003",
+      "city": "Dhaka",
+      "area": "Mirpur",
+      "address": "House 44, Block C, Section 10, Mirpur, Dhaka 1216",
+      "joined_at": "2024-06-21",
+      "loyalty_tier": "silver",
+      "preferred_payment": "Nagad",
+      "favorite_categories": [
+        "toys-scratchers",
+        "collars-harnesses"
+      ],
+      "pets": [
+        {
+          "name": "Luna",
+          "species": "cat",
+          "breed": "Domestic Shorthair",
+          "age_years": 1,
+          "notes": "Very playful, loves feather toys."
+        }
+      ],
+      "order_ids": [
+        "ORD-1003",
+        "ORD-1018"
+      ],
+      "order_count": 2,
+      "lifetime_spend_bdt": 1150
+    },
+    {
+      "id": "C004",
+      "name": "Rafiq Hasan",
+      "email": "rafiq.hasan@example.com",
+      "phone": "+8801700000004",
+      "city": "Chattogram",
+      "area": "Agrabad",
+      "address": "Flat 3A, Agrabad Commercial Area, Chattogram 4100",
+      "joined_at": "2024-01-09",
+      "loyalty_tier": "silver",
+      "preferred_payment": "COD",
+      "favorite_categories": [
+        "food-treats",
+        "health-medicine"
+      ],
+      "pets": [
+        {
+          "name": "Tom",
+          "species": "cat",
+          "breed": "Rescue tabby",
+          "age_years": 4,
+          "notes": "Adopted from the street, dewormed every 3 months."
+        }
+      ],
+      "order_ids": [
+        "ORD-1004",
+        "ORD-1021"
+      ],
+      "order_count": 2,
+      "lifetime_spend_bdt": 3725
+    },
+    {
+      "id": "C005",
+      "name": "Maliha Chowdhury",
+      "email": "maliha.chowdhury@example.com",
+      "phone": "+8801700000005",
+      "city": "Dhaka",
+      "area": "Uttara",
+      "address": "House 21, Road 7, Sector 4, Uttara, Dhaka 1230",
+      "joined_at": "2023-09-18",
+      "loyalty_tier": "gold",
+      "preferred_payment": "bKash",
+      "favorite_categories": [
+        "toys-scratchers",
+        "beds-furniture",
+        "food-treats"
+      ],
+      "pets": [
+        {
+          "name": "Coco",
+          "species": "cat",
+          "breed": "Siamese",
+          "age_years": 2,
+          "notes": "Vocal, loves window perches."
+        },
+        {
+          "name": "Pepper",
+          "species": "cat",
+          "breed": "Bengal",
+          "age_years": 1,
+          "notes": "High-energy, destroys cheap toys."
+        }
+      ],
+      "order_ids": [
+        "ORD-1005",
+        "ORD-1015"
+      ],
+      "order_count": 2,
+      "lifetime_spend_bdt": 4760
+    },
+    {
+      "id": "C006",
+      "name": "Imran Hossain",
+      "email": "imran.hossain@example.com",
+      "phone": "+8801700000006",
+      "city": "Sylhet",
+      "area": "Zindabazar",
+      "address": "Holding 18, Zindabazar, Sylhet 3100",
+      "joined_at": "2024-08-30",
+      "loyalty_tier": "bronze",
+      "preferred_payment": "Card",
+      "favorite_categories": [
+        "food-treats",
+        "litter-boxes"
+      ],
+      "pets": [
+        {
+          "name": "Billu",
+          "species": "cat",
+          "breed": "Orange tabby",
+          "age_years": 6,
+          "notes": "Slightly overweight, on indoor weight-control food."
+        }
+      ],
+      "order_ids": [
+        "ORD-1006",
+        "ORD-1017"
+      ],
+      "order_count": 2,
+      "lifetime_spend_bdt": 2680
+    },
+    {
+      "id": "C007",
+      "name": "Farzana Akter",
+      "email": "farzana.akter@example.com",
+      "phone": "+8801700000007",
+      "city": "Dhaka",
+      "area": "Mohammadpur",
+      "address": "House 9, Road 2, Block B, Mohammadpur, Dhaka 1207",
+      "joined_at": "2025-02-11",
+      "loyalty_tier": "silver",
+      "preferred_payment": "bKash",
+      "favorite_categories": [
+        "food-treats",
+        "health-medicine"
+      ],
+      "pets": [
+        {
+          "name": "Pori",
+          "species": "cat",
+          "breed": "Persian",
+          "age_years": 0,
+          "notes": "5-month-old kitten, first vaccinations done."
+        }
+      ],
+      "order_ids": [
+        "ORD-1007",
+        "ORD-1022"
+      ],
+      "order_count": 2,
+      "lifetime_spend_bdt": 5190
+    },
+    {
+      "id": "C008",
+      "name": "Arif Mahmud",
+      "email": "arif.mahmud@example.com",
+      "phone": "+8801700000008",
+      "city": "Khulna",
+      "area": "Sonadanga",
+      "address": "House 77, Sonadanga R/A, Khulna 9100",
+      "joined_at": "2025-03-27",
+      "loyalty_tier": "bronze",
+      "preferred_payment": "COD",
+      "favorite_categories": [
+        "collars-harnesses",
+        "toys-scratchers"
+      ],
+      "pets": [
+        {
+          "name": "Shadow",
+          "species": "cat",
+          "breed": "Black domestic",
+          "age_years": 3,
+          "notes": "Goes out on the roof terrace with a harness."
+        }
+      ],
+      "order_ids": [
+        "ORD-1008",
+        "ORD-1019"
+      ],
+      "order_count": 2,
+      "lifetime_spend_bdt": 1130
+    },
+    {
+      "id": "C009",
+      "name": "Tasnim Karim",
+      "email": "tasnim.karim@example.com",
+      "phone": "+8801700000009",
+      "city": "Dhaka",
+      "area": "Banani",
+      "address": "Flat 8C, Road 11, Banani, Dhaka 1213",
+      "joined_at": "2023-07-05",
+      "loyalty_tier": "platinum",
+      "preferred_payment": "Nagad",
+      "favorite_categories": [
+        "food-treats",
+        "litter-boxes",
+        "health-medicine",
+        "beds-furniture"
+      ],
+      "pets": [
+        {
+          "name": "Mochi",
+          "species": "cat",
+          "breed": "Ragdoll",
+          "age_years": 4,
+          "notes": "Gentle, long coat needs grooming."
+        },
+        {
+          "name": "Biscuit",
+          "species": "cat",
+          "breed": "Scottish Fold",
+          "age_years": 2,
+          "notes": "Prefers wet food."
+        },
+        {
+          "name": "Oreo",
+          "species": "cat",
+          "breed": "Tuxedo domestic",
+          "age_years": 7,
+          "notes": "Senior, gets a vet check every 6 months."
+        }
+      ],
+      "order_ids": [
+        "ORD-1009",
+        "ORD-1016",
+        "ORD-1024"
+      ],
+      "order_count": 3,
+      "lifetime_spend_bdt": 14650
+    },
+    {
+      "id": "C010",
+      "name": "Shakib Rahman",
+      "email": "shakib.rahman@example.com",
+      "phone": "+8801700000010",
+      "city": "Rajshahi",
+      "area": "Boalia",
+      "address": "House 5, Boalia, Rajshahi 6100",
+      "joined_at": "2025-05-16",
+      "loyalty_tier": "bronze",
+      "preferred_payment": "bKash",
+      "favorite_categories": [
+        "food-treats"
+      ],
+      "pets": [
+        {
+          "name": "Kalu",
+          "species": "cat",
+          "breed": "Domestic Shorthair",
+          "age_years": 2,
+          "notes": "Not a picky eater."
+        }
+      ],
+      "order_ids": [
+        "ORD-1010",
+        "ORD-1023"
+      ],
+      "order_count": 2,
+      "lifetime_spend_bdt": 3960
+    },
+    {
+      "id": "C011",
+      "name": "Nabila Islam",
+      "email": "nabila.islam@example.com",
+      "phone": "+8801700000011",
+      "city": "Dhaka",
+      "area": "Bashundhara R/A",
+      "address": "House 14, Road 3, Block D, Bashundhara R/A, Dhaka 1229",
+      "joined_at": "2024-04-02",
+      "loyalty_tier": "gold",
+      "preferred_payment": "Card",
+      "favorite_categories": [
+        "toys-scratchers",
+        "collars-harnesses",
+        "food-treats"
+      ],
+      "pets": [
+        {
+          "name": "Zeus",
+          "species": "cat",
+          "breed": "Bengal",
+          "age_years": 3,
+          "notes": "Needs lots of climbing and scratching surfaces."
+        }
+      ],
+      "order_ids": [
+        "ORD-1011",
+        "ORD-1020"
+      ],
+      "order_count": 2,
+      "lifetime_spend_bdt": 5120
+    },
+    {
+      "id": "C012",
+      "name": "Rubel Khan",
+      "email": "rubel.khan@example.com",
+      "phone": "+8801700000012",
+      "city": "Gazipur",
+      "area": "Tongi",
+      "address": "Holding 31, Station Road, Tongi, Gazipur 1710",
+      "joined_at": "2025-06-08",
+      "loyalty_tier": "bronze",
+      "preferred_payment": "COD",
+      "favorite_categories": [
+        "health-medicine",
+        "food-treats"
+      ],
+      "pets": [
+        {
+          "name": "Mitu",
+          "species": "cat",
+          "breed": "Persian",
+          "age_years": 8,
+          "notes": "Senior, needs soft food and regular deworming."
+        }
+      ],
+      "order_ids": [
+        "ORD-1012",
+        "ORD-1025"
+      ],
+      "order_count": 2,
+      "lifetime_spend_bdt": 1675
+    }
+  ]
+}

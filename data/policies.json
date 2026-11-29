@@ -1,0 +1,90 @@
+{
+  "company": { "name": "PetZone", "email": "hello@petzone.example", "phone": "+880 1700-000000", "hours": "Saturday to Thursday, 10:00 to 20:00 (Bangladesh time)", "address": "Dhaka, Bangladesh" },
+  "policies": [
+    {
+      "id": "terms", "title": "Terms of Service", "last_updated": "2026-10-01",
+      "summary": "The rules for using the PetZone website and buying from us.",
+      "clauses": [
+        { "id": "terms-1", "text": "By using the PetZone website or placing an order you agree to these terms. If you do not agree, please do not use the site." },
+        { "id": "terms-2", "text": "You must be at least 18 years old, or have a parent or guardian's permission, to place an order." },
+        { "id": "terms-3", "text": "Product descriptions, images and prices are provided in good faith. Photos are for illustration and packaging may differ slightly. We may correct pricing or stock errors and will contact you if an order is affected." },
+        { "id": "terms-4", "text": "An order is accepted when we confirm it by SMS or email. We may decline or cancel an order if an item is unavailable, a price was shown in error, or we suspect fraud." },
+        { "id": "terms-5", "text": "All prices are in Bangladeshi Taka (BDT) and include applicable VAT. Coupon codes are single-use per order, cannot be combined and have no cash value." },
+        { "id": "terms-6", "text": "PetZone is not liable for indirect losses. Nothing in these terms limits your rights under Bangladeshi consumer protection law." }
+      ]
+    },
+    {
+      "id": "shipping", "title": "Shipping & Delivery Policy", "last_updated": "2026-10-01",
+      "summary": "Delivery fees, timing and couriers.",
+      "clauses": [
+        { "id": "shipping-1", "text": "We ship across Bangladesh. Orders are dispatched on the next business day after they are placed (Friday and public holidays excluded)." },
+        { "id": "shipping-2", "text": "Delivery fee: BDT 70 inside Dhaka city, BDT 130 outside Dhaka. Orders with a subtotal of BDT 3,000 or more ship free anywhere in Bangladesh." },
+        { "id": "shipping-3", "text": "Estimated delivery after dispatch: 1 to 2 business days inside Dhaka city, 3 to 5 business days elsewhere. These are estimates and not guarantees." },
+        { "id": "shipping-4", "text": "Couriers: Pathao and RedX inside Dhaka city; Steadfast and Sundarban Courier for other districts. You will receive a tracking number by SMS and email." },
+        { "id": "shipping-5", "text": "Please provide a complete address and a reachable phone number. If delivery fails after three attempts the parcel returns to us and redelivery may cost the delivery fee again." },
+        { "id": "shipping-6", "text": "Check your parcel in front of the courier where possible and report any visible damage within 24 hours." }
+      ]
+    },
+    {
+      "id": "returns", "title": "Returns & Refunds Policy", "last_updated": "2026-10-01",
+      "summary": "7-day returns for damaged, defective or wrong items, with refunds in 5 to 7 business days.",
+      "clauses": [
+        { "id": "returns-1", "text": "You may return an item within 7 days of delivery if it is damaged, defective, expired or not what you ordered. Contact support with your order number and photos." },
+        { "id": "returns-2", "text": "Returned items must be unused and in their original packaging, except where the fault is the reason for the return." },
+        { "id": "returns-3", "text": "For hygiene and safety we cannot accept returns of opened food, opened litter, opened medicines, grooming products or used items, unless they arrived damaged or were the wrong item." },
+        { "id": "returns-4", "text": "We arrange the courier pick-up for approved returns at our cost when the problem is our error or a defect. For change-of-mind returns of eligible unopened items, the customer pays the return delivery fee." },
+        { "id": "returns-5", "text": "Refunds are issued within 5 to 7 business days after we receive and inspect the item. They go back to the original payment method. Cash on Delivery orders are refunded to a bKash or Nagad number you provide." },
+        { "id": "returns-6", "text": "If we ship the wrong item or it arrives damaged, we will refund the full amount including the delivery fee or send a replacement, whichever you prefer." }
+      ]
+    },
+    {
+      "id": "cancellation", "title": "Order Cancellation Policy", "last_updated": "2026-10-01",
+      "summary": "Cancel free of charge until your order is dispatched.",
+      "clauses": [
+        { "id": "cancellation-1", "text": "You can cancel an order free of charge while it is in 'processing' status, before dispatch. Contact support with your order number." },
+        { "id": "cancellation-2", "text": "Prepaid orders cancelled before dispatch are refunded in full to the original payment method within 5 to 7 business days." },
+        { "id": "cancellation-3", "text": "Once an order is 'shipped' it cannot be cancelled. You may refuse delivery or request a return under the Returns & Refunds Policy." },
+        { "id": "cancellation-4", "text": "We may cancel an order if the item is out of stock, payment fails, or we cannot reach you to confirm a Cash on Delivery order. We will notify you and refund any payment made." }
+      ]
+    },
+    {
+      "id": "payments", "title": "Payment Policy", "last_updated": "2026-10-01",
+      "summary": "Accepted payment methods and how payments are handled.",
+      "clauses": [
+        { "id": "payments-1", "text": "We accept bKash, Nagad, debit and credit cards (processed by SSLCommerz) and Cash on Delivery. All amounts are in BDT." },
+        { "id": "payments-2", "text": "bKash, Nagad and card payments are charged when the order is placed. If a payment fails the order is held as 'awaiting payment' and you can retry from the order page." },
+        { "id": "payments-3", "text": "Cash on Delivery is paid in cash to the courier on arrival. Please keep the exact amount ready. Repeated refused COD parcels may lead us to require prepayment on future orders." },
+        { "id": "payments-4", "text": "We never ask for your card PIN, OTP or bKash/Nagad PIN. Card details are entered on the SSLCommerz secure page and are not stored by PetZone." },
+        { "id": "payments-5", "text": "If you were charged but the order shows unpaid, email us the transaction ID and we will reconcile it, normally within one business day." }
+      ]
+    },
+    {
+      "id": "health-disclaimer", "title": "Medicine & Health Disclaimer", "last_updated": "2026-10-01",
+      "summary": "Our health products do not replace veterinary advice.",
+      "clauses": [
+        { "id": "health-1", "text": "Information on this site, including product descriptions and FAQs, is general guidance and is not veterinary advice." },
+        { "id": "health-2", "text": "Always read the product leaflet and dose by your cat's weight and age. Consult a vet before using any medicine on kittens, pregnant or nursing cats, senior cats or cats with existing conditions." },
+        { "id": "health-3", "text": "If your cat shows signs of illness such as vomiting, lethargy, loss of appetite or difficulty breathing, see a veterinarian promptly." },
+        { "id": "health-4", "text": "Keep all medicines and cleaning products out of reach of children and pets." }
+      ]
+    },
+    {
+      "id": "privacy", "title": "Privacy Policy", "last_updated": "2026-10-01",
+      "summary": "What personal data we collect, why, and your choices.",
+      "clauses": [
+        { "id": "privacy-1", "text": "We collect the information you give us when you order or create an account: name, phone number, email, delivery address, your cat's details if you add them, and order history." },
+        { "id": "privacy-2", "text": "We use it to process and deliver orders, handle payments and returns, provide support and, if you agree, send offers. We share the minimum data with couriers (for delivery) and payment providers (for payment)." },
+        { "id": "privacy-3", "text": "We do not sell your personal data. We keep order records for as long as needed for accounting and legal reasons." },
+        { "id": "privacy-4", "text": "You can ask us to view, correct or delete your personal data, or to stop marketing messages, by emailing hello@petzone.example." }
+      ]
+    },
+    {
+      "id": "cookies", "title": "Cookies Policy", "last_updated": "2026-10-01",
+      "summary": "How we use cookies and similar technologies.",
+      "clauses": [
+        { "id": "cookies-1", "text": "We use essential cookies and local storage to make the site work, for example to remember your cart." },
+        { "id": "cookies-2", "text": "With your consent we may use analytics cookies to understand how the site is used. You can block cookies in your browser settings; the site will still work but some features may be limited." }
+      ]
+    }
+  ]
+}

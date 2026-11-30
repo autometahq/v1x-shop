@@ -149,7 +149,6 @@ ${body}
 
 <div data-toast role="status" aria-live="polite" class="pointer-events-none fixed inset-x-0 bottom-6 z-50 mx-auto w-fit max-w-[90vw] translate-y-24 rounded-full border-2 border-ink bg-sun px-5 py-3 font-bold opacity-0 shadow-sticker transition duration-300"></div>
 <script src="/assets/js/main.js" defer></script>
-<script src="https://v1x.nexzencx.ai/webchat/chatbot-loader.js" defer></script>
 </body>
 </html>
 `;
